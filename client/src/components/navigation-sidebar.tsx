@@ -4,27 +4,24 @@ import { bookContent as paperContent } from "@shared/book-content";
 // Create a table of contents based on the philosophical content with major sections
 const createTableOfContents = () => {
   const tableOfContents: Array<{ id: string; title: string; level: number }> = [
-    // Major sections from the philosophical content
-    { id: "section-1-0", title: "1.0 Why we must grant that there are non-spatiotemporal entities", level: 0 },
-    { id: "section-1-1", title: "1.1 Non-spatiotemporal entities (continued)", level: 1 },
-    { id: "section-1-2", title: "1.2 Logic property-based, not set-based", level: 1 },
-    { id: "section-1-3", title: "1.3 Logic property-based, not set-based (continued)", level: 1 },
-    { id: "section-1-4", title: "1.4 The axiom of extensionality", level: 1 },
+    // Based on the actual content sections from the new book about propositions and truth
+    { id: "section-1", title: "1.0 Propositions as sets of properties", level: 0 },
+    { id: "section-1-1", title: "1.1 The Argument", level: 1 },
+    { id: "section-1-2", title: "1.2 The unity of the proposition", level: 1 },
+    { id: "section-1-3", title: "1.3 More on the decomposition of propositions", level: 1 },
+    { id: "section-1-4", title: "1.4 Another desideratum satisfied", level: 1 },
     
-    { id: "section-2-0", title: "2.0 Arguments against Platonism", level: 0 },
-    { id: "section-2-1", title: "2.1 Argument #1 against Platonism", level: 1 },
-    { id: "section-2-2", title: "2.2 Argument #2", level: 1 },
-    { id: "section-2-3", title: "2.3 Argument #3: The third-man argument", level: 1 },
-    { id: "section-2-4", title: "2.4 Argument #4: causal impotence of properties", level: 1 },
-    { id: "section-2-5", title: "2.5 Argument #5: causal theory of knowledge", level: 1 },
-    { id: "section-2-6", title: "2.6 Argument #6: Conceptualism", level: 1 },
-    { id: "section-2-7", title: "2.7 Argument #7: Resemblance nominalism", level: 1 },
-    { id: "section-2-8", title: "2.8 Argument #8: Conventionalism", level: 1 },
+    { id: "section-2", title: "2.0 Molecular propositions", level: 0 },
+    { id: "section-2-1", title: "2.1 Existence-claims", level: 1 },
+    { id: "section-2-2", title: "2.2 Negative non-quantified propositions", level: 1 },
     
-    { id: "section-3-0", title: "3.0 Nominalism", level: 0 },
-    { id: "section-4-0", title: "4.0 Properties demystified", level: 0 },
-    { id: "section-5-0", title: "5.0 Relations and higher-order properties", level: 0 },
-    { id: "section-6-0", title: "6.0 Sets and propositions identical with properties", level: 0 }
+    { id: "section-3", title: "3.0 Direct reference and non-existent objects", level: 0 },
+    { id: "section-3-1", title: "3.1 Properties and existence", level: 1 },
+    { id: "section-3-2", title: "3.2 Truth conditions and direct reference", level: 1 },
+    
+    { id: "section-4", title: "4.0 Further analysis of molecular propositions", level: 0 },
+    { id: "section-4-1", title: "4.1 Negation and false propositions", level: 1 },
+    { id: "section-4-2", title: "4.2 Properties of propositions", level: 1 }
   ];
   
   return tableOfContents;

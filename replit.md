@@ -261,13 +261,19 @@ Preferred communication style: Simple, everyday language.
   - When user highlights text, "Discuss" button opens dedicated discussion modal
   - Modal automatically generates AI explanation of selected passage to enlighten and engage user
   - Allows ongoing dialogue about specific passage with conversation history
-- July 17, 2025: COMPLETE DOCUMENT REPLACEMENT - Introduction to Symbolic Logic
-  - COMPLETE TEXT REPLACEMENT: Replaced all existing content with "Introduction to Symbolic Logic" by J.-M. Kuczynski
-  - Extracted authentic 87,382-character text from user-uploaded authoritative PDF edition
-  - Content now covers fundamental logical concepts: inference, deduction, induction, entailment, validity, soundness
-  - Structured comprehensive logical education: formal/informal logic, model theory, truth functions, set theory
-  - Updated AI context to handle logical reasoning, symbolic notation, and philosophical foundations of logic
+- August 1, 2025: COMPLETE DOCUMENT REPLACEMENT - "What Are Propositions and What Is Truth?" by John-Michael Kuczynski
+  - COMPLETE TEXT REPLACEMENT: Replaced all content with new philosophical work about propositions and truth
+  - Updated AI context across ALL functions (chat, study guide, rewrite, test, etc.) to work with new content about:
+    * Propositions as sets of properties and truth as instantiatedness
+    * The unity of propositions and decomposition into constituent properties  
+    * Molecular propositions, existence-claims, and negative propositions
+    * Direct reference theory and the problem of non-existent objects
+    * Russell-Kaplan-Salmon analysis and possible worlds approach
+  - CREATED proper table of contents navigation with 14 sections corresponding to new book structure
+  - UPDATED book title in header from "Introduction to Symbolic Logic" to "What Are Propositions and What Is Truth?"
+  - Added HTML anchor IDs to content sections for proper navigation linking
   - ALL API KEYS ACTIVATED: OpenAI ✅, Anthropic ✅, Perplexity ✅, DeepSeek ✅, Azure Speech ✅, Google Speech ✅ - comprehensive AI and speech services fully operational
+  - USER TEXT PRESERVED EXACTLY: Zero modifications to user-provided content - pure passthrough maintained
   - All existing functionality preserved: chat, rewrite, voice, text selection, math mode, passage discussion
   - Zero content modification - pure passthrough of uploaded PDF maintains academic integrity
   - Application now serves as comprehensive symbolic logic learning platform with AI-powered analysis

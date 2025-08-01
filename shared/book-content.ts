@@ -1,359 +1,447 @@
-export function getFullDocumentContent(): string {
-  return bookContent.sections.map(section => section.content).join('\n\n');
-}
-
 export const bookContent: BookContent = {
-  title: "Properties and Non-Spatiotemporal Existence",
+  title: "What Are Propositions and What Is Truth?",
   author: "John-Michael Kuczynski",
   sections: [
     {
       id: "section-1",
       title: "Section 1",
-      content: `1.0 Why we must grant that there are non-spatiotemporal entities
+      content: `<div id="section-1">1.0 Propositions as sets of properties, truth as instantiatedness of said properties
 
-Not everything that exists is in space-time. Everything that is in space-time is an instance of at least one property, and properties are not themselves in space-time. I like to play tennis. I thus have the property of liking to play tennis and am thus an instance of that property. I am obviously in space-time, but that property is not. No matter how thoroughly one searches the universe, one will never encounter the property of liking to play tennis. One will, at most, encounter its instances.
+By a "proposition," I mean what is meant by an utterance of a sentence. If I point at Smith and say "that man is a scoundrel," the meaning of my utterance is is a proposition.
 
-Many hold that, although property-instances exist, properties per se either don't exist or exist but only because they're identical with spatiotemporal entities of some kind (e.g., aggregates of their own instances, ideas in people's minds). In this chapter, we'll discuss why this seemingly reasonable viewpoint cannot be sustained. We'll also see why the negation of this viewpoint is, contrary to initial appearances, utterly consonant with commonsense.
+In this chapter, we'll provide answers to the questions "what are propositions?" and "what is it for propositions to be true?" Here's what we'll see. Propositions are sets of properties; and a proposition is true just in case the properties that are members of it are instantiated-so what it is for a proposition to be true is for the members of the set with which it is identical to be jointly instantiated. Roughly, truth is instantiatedness. Less roughly, truth is identical with the property of being a set (of a certain kind) all of whose members are instantiated. Aside from a few brief remarks, I will leave it open whether all sets of properties qualify as propositions (hence the parenthetical hedge in the last sentence). But a case will be made that only sets of properties are propositions.</div>
 
-Properties themselves have properties. The property of being a square circle has the property of being uninstantiated. Properties of properties are higher-order properties. Properties that are not higher-order properties are first-order properties. The instances of higher-properties, being properties themselves, are not in space-time. The instances of first-order properties are in space-time.
+<div id="section-1-1">2.0 The Argument</div>
 
-Everything that exists is either a property or is in space-time. Non-spatiotemporal entities that seem not to be properties always turn out to be so. For example, propositions are not spatiotemporal and propositions do not initially seem to be identical with properties. (Propositions are sentence-meanings.) But propositions turn out to be properties. (We'll see why in Chapter 3.) Sets are not spatiotemporal, and sets do not initially appear to be identical with properties. But they too turn out to be properties. (But, contrary to what many a philosopher has said, properties are not identical with the sets that contain their own instances. The property of being a bird is not identical with the set of all birds. It's identical with a very different set, as we'll see at the end of the present chapter.)
+Consider the proposition:
 
-The doctrine that spatiotemporal things are instances of non-spatiotemporal things is known as "Platonism." This is because Plato was the first person to advocate that doctrine. Sometimes Platonism is known as the theory of universals, and we will sometimes refer to it that way. The doctrine that properties don't exist, or do exist but only because they are identical with spatiotemporal entities, is sometimes referred to as "nominalism." But we'll usually refer to it as "anti-Platonism."
+1. Tommy is smoking.
 
-Incidentally, nominalism is so called because some anti-Platonists held that universals are identical with word. ("Nomen" being the Latin word for "name" or "word.") In Section 3.0, we'll see that this position, in addition to being false, is incoherent, the reason being that words are themselves universals.
+Intuitively, this proposition seems to consist of at least three components: first, Tommy (or, in any case, something "individuative" of Tommy: perhaps a property that he uniquely instantiates or a concept under which he and he alone falls); second, the property of smoking; and, third, some kind of "synthesis" of the two-some complex constituent that involves Tommy's smoking. (We will try to state precisely what this synthesis involves.)
 
-1.1 Why we must grant that there are non-spatiotemporal entities (continued)
+If 1 is true, then:
 
-Given that:
+A. the property of being identical with Tommy
 
-(1) Sally and Fred are both intelligent
+is instantiated, and so is
 
-it follows that there is something that they have in common; that is, that
+B. the property of smoking.
 
-(2) there exists some property P such that Fred is an instance of P and Sally is an instance of P.
+But, of course, those two properties could be instantiated in a world where Tommy is not smoking-in a world where, for example, Larry is smoking and a non-smoking Tommy is playing golf. We thus need a third property-a property such that, if a set S contains that property along with A and B, then 1 will be true just in case all of S's members are instantiated. That third property is not hard to identify. It is:
 
-Instances of intelligence are in space-time. Einstein was in space-time; so was Keynes. But intelligence itself is not in space-time. "But mightn't the property of intelligence be nothing other than some sort of aggregate of all its instances?," one might ask. "Mightn't there be some way of spatio-temporalizing that entity?"
+C. The property of being identical with something that is smoking and is identical with Tommy.
 
-No. Consider the property of having a perfectly triangular shape. Nothing has this property. Are we to say that it doesn't exist? Were we to do so, we'd be saying that, since there are no instances of the property of triangularity, that property doesn't exist. Which is the same as saying there exists a property, viz. that of triangularity, such that, because nothing has it, it doesn't exist. Which is absurd.
+Before moving on, let's look at the apparatus that we've been developing. Once again, let S be a set that contains all and only A, B, and C; and remember that we have identified S with 1 (the proposition that Tommy is smoking).
 
-Also, a consequence of identifying properties with "aggregates" of their instances is that properties that clearly aren't identical with each other must be seen as being identical with each other. (In this context, the word "aggregate" can refer to any spatiotemporal entity that is composed, in any sense of the word "compose," of other spatiotemporal entities.) There are no perfectly spherical objects; nor, as we just pointed out, are there any perfectly triangular objects. So, if we identify properties with aggregates of their instances, the aggregate of all the instances of the one property is identical with the aggregate of all the instances of the other, the reason being that each aggregate is a perfect nullity.
+First of all, if C is instantiated, so are B and A. Further, if C, and therefore B and A, are instantiated, then, and only then, is 1 true. It follows that 1 is true if and only if each of A, B, and C is instantiated. This is consistent with, and even corroborates, the thesis that 1 is S and that 1's being true is S's members being jointly instantiated.
 
-A story will clarify these points. Max is the world's greatest harpsichord player. He's also the only redhaired person who ever has, or ever will, set foot in house X. The property red-haired person who sets foot in X is co-extensive with the property world's greatest harpsichord player. Given that, for this reason, there is no aggregate of things having either property, it follows that no aggregate of things having the one property is different in any respect from any aggregate having the other property. This means that, anything x that is an aggregate of the one kind will be identical with anything y that is an aggregate of the other. Thus, a consequence of identifying properties with aggregates of their instances is that there cannot be distinct, uninstantiated properties. But that's absurd. The property of being a perfect husband is obviously distinct from the property of being a perfect soldier, even though neither property is instantiated.
+Of course, that does not by itself show that 1 can be identified with S or that 1's being true can be identified with S's members being jointly instantiated. After all, there are infinitely many distinct sets of properties such that 1 is true just in case their members are instantiated. For example, let Z be the set containing the following properties and nothing besides: the property of being identical with a smoking Tommy; the property of being an even number; the property of being three sided if a triangle. The second two properties are instantiated in every possible world, given that even numbers necessarily exist and given that triangles cannot fail to have three sides. But surely Z cannot be identified with 1, the reason being that Z's membership cannot, at least not in a sufficiently natural manner, be aligned with what we know about 1's constituency.
 
-1.2 Logic property-based, not set-based
+But S's membership does so align, as a brief look back makes clear. S's members are (or at least include) A, B, and C. 1's constituents are (or at least include):
 
-Consider the clearly correct statement that:
+(i) something individuative of Tommy,
 
-(1) squareness is a form of rectangularity.
+(ii) the property of smoking, and
 
-On the face of it, (1) seems to make a statement about the property of squareness. So, if (1) 's appearance is to be trusted, then there exists a property (viz. that of squareness) that has another property (viz. that of being a form of rectangularity).Many philosophers have tried to show that, despite its appearance, (1) doesn't really talk about properties per se and that it instead talks about their instances. They've proposed that the real meaning of (1) is:
+(iii) something that combines those two things.
 
-(2) everything that is square is a rectangle.
+Obviously A is individuative of Tommy. (Only Tommy can have that property; and, what is more, he must have it.) So far, so good. (ii) and B are identical. So far, still so good.
 
-And they've proposed that other statements that, like (1), seem to refer to properties be treated similarly. (So "green is a color," they say really just means that everything green has a color.)
+What about C? That property is instantiated exactly if A and B are both instantiated. So, in a very clear sense of the term "combine," that property combines the property of smoking with (something individuative of) Tommy. (In the relevant sense of the term "combine," one property "combines" n other properties exactly if the first is instantiated exactly if the other n properties are jointly instantiated.) And we know that, in some way or other, 1 combines (something individuative of) Tommy with the property of smoking. In at least one respect, then, C's relationship to A and B is suggestively similar to 1's relationship to its parts. Moreover, C "dominates" each of A and B in a way suggestively similar to the way in which 1 dominates its constituents. A's being instantiated is necessary but not sufficient for C's being instantiated, the same being true of B's being instantiated. Tommy's existing is necessary but not sufficient for 1's being true, the same being true of somebody's being a smoker.
 
-But (1) doesn't mean the same thing as (2). If there were exactly two square things, x and y, and x and y happened to be green, the statement:
+While none of this demonstrates definitively that 1 is identical with S or that 1's being true is identical with S's being instantiated, we have, I believe, found enough of a match between 1/1's being true and S/S's members' being instantiated to warrant looking into the idea that they might be one and the same.
 
-(3) everything that is square is green
+<div id="section-1-2">2.1 The unity of the proposition</div>
 
-would be true, but
+How does 1 combine Tommy with the property of smoking? According to Frege, Tommy (or some concept thereof) saturates that property (or some concept thereof). (Henceforth, I'll omit the qualification "or some concept thereof.") But this doesn't help at all. For, as Davidson (1967) observed, the term "saturate" is just another label for the operation in question. So while the Fregean statement:
 
-(4) squareness is a form of greenness
+(FR) "1 is the result of Tommy's saturating the concept of smoking"
 
-would be false (and so would other statements of its ilk; e.g., "squareness is a color").
+may well be correct, we don't know what it means.
 
-Of course, the statement
+We are in a position to give the meaning of FR and to say what this mysterious "saturating" amounts to. We've argued that 1 is a set whose members include the property of being Tommy, the property of smoking, and the property of being a smoking Tommy. 1 is the result of Tommy's "saturating" the property/concept of smoking in the sense that 1 is identical with a set S that consists of those three properties.
 
-(5) everything that is square is for that very reason a rectangle
+For any proposition X, to say that X is the result of Y's "saturating" Z (for some Y and Z) is to say that X is a set whose members are the property of being identical with X, and Z itself, and also the property of being identical with something that is identical with X and also has Z.
 
-is true, whereas
+<div id="section-1-3">2.2 More on the decomposition of propositions</div>
 
-(6) everything that is square is for that very reason green
+It is indisputable that 1 is true just in case C is instantiated. So why not just identify 1 with C, and 1's being true with C's being instantiated? Why go through the rigmarole that we went through? Why bother with A and B and, in general, any other properties other than C? Because if we identify 1 with C, and 1's being true with C's being instantiated, our theory won't accommodate the very reasonable presumption that 1 has discrete parts corresponding to Tommy and to the property of smoking.
 
-is false, even if the only two square things happen to be green.
-
-What (5) says is that:
-
-(7) a thing's being a square is responsible for its being a rectangle,
-
-which is obviously correct; and (6) says that:
-
-(8) a thing's being a square is responsible for its being green,
-
-which is obviously false. But (6) collapses into (1). (6) says that, to the extent that everything square is rectangular, it's because the property of squareness bears a certain relation (that of being a form of) to the relation of rectangularity. The relationship between a thing's being a square and its being a rectangle is, (6) rightly says, to be understood in terms of a relationship holding between squareness and rectangularity. But the relationship between a thing's being square and its being green is not to be understood in such terms.`
+Consider an instance of the property of being a smoking Tommy. Obviously that instance will involve Tommy smoking. But it will not, at least in any obvious way, contain a discrete part corresponding to Tommy or a discrete part corresponding to smoking. And what is true of an instance of that property is, quite possibly, true of the property itself. It cannot be taken for granted that C has a discrete part corresponding to Tommy or to smoking or to anything else. In fact, being a non-spatiotemporal entity, C won't have discrete parts in any straightforward sense at all.`
     },
     {
       id: "section-2",
       title: "Section 2",
-      content: `A thing is a rectangle in virtue of its being a square, but a thing isn't green not in virtue of its being a square even if it happens to be a square. Whenever one encounters an expression like "in virtue of," "ipso facto," "to the extent that," or "for that very reason," one knows that one is dealing with a statement that is primarily about properties and only secondarily about objects. If I say that "copper things are ipso facto good conductors of electricity," I'm saying that the relationship between a given thing's being made of copper and its being a good conductor of electricity isn't fortuitous and is grounded in the natures of those two properties. In other words, to understand why an instance of the first property is an instance of the second, one looks to the natures of those properties. The connection goes from property instance (instance of being made of copper) to property (property of being made of copper) to property (property of being a good conductor of electricity) to property-instance (instance of being a good conductor of electricity). And the reason why "copper things are ipso facto in JMK's living room" is false is that, even though (so we will suppose for argument's sake) every copper object happens to be in my living room, the connection between x's being made of copper and x's being in my living room isn't routed in that way through those properties.
+      content: `<div id="section-2">The impression that C is part-less, or at least lacking in the right kind of parts, is reinforced when we look at what an instance of C is like. Such an instance is, to adapt Kenneth Taylor's (1998) apt expression, a dent or ripple in the quantum; it is a shift in the movement of mass-energy. Of course, that mass-energy is (by hypothesis) sufficient for the existence of Tommy and of smoking and, indeed, of a smoking Tommy. But you would have a devil of a time isolating some part of that distribution that corresponded to Tommy, then distinguishing that from some other part corresponding to smoking, and then finding a third that fused those two, otherwise discrete, entities into a discrete instance of a smoking Tommy.</div>
 
-All principles connections are relationships between properties. This means that nomic connections (e.g., the connection between a thing's being made of copper and its being a good conductor of electricity) and also all logical connections (e.g., the connections between a thing's having knowledge and its having a mind) are expressed by statements whose subjects are properties. The correct statement that:
+By contrast, the proposition:
 
-(9) For any x, the statement x has knowledge entails x has a mind
+1. Tommy is smoking
 
-is another way of saying that
+is, of its very nature, neatly parsed into Tommy, the property of smoking, and a third constituent that synthesizes the two just mentioned. The neat articulations found in 1 are found, in some form, in S. Those articulations, though found in S's membership as a whole, are not found in C taken by itself, making S, but not C, a suitable mirror for the decompositional structure of 1.
 
-(10) something that has knowledge for that very reason has a mind of some kind.
+States of affairs (or "facts," as they are sometimes called) do not, as Ian Hacking (1975) long ago put it, have the same kinds of "articulations" as propositions. The quantum-ripples on which the truth of a proposition supervenes don't have anything like the structure of that proposition. Whereas the proposition Tommy is smoking clearly has a unique, and relatively simple decomposition into Tommy (or some property/concept individuative thereof), the property of smoking, etc., the state of affairs in which Tommy's smoking consists-the confluence of psychological, physiological, and, ultimately, sub-atomic disturbances-obviously doesn't uniquely decompose into Tommy, the property of smoking. In fact, it seems a stretch to suppose that it even has one such decomposition.
 
-And (10) is another way of saying that:
+2.2.1 A corollary
 
-(10) the property of having knowledge is a form of the property of having a mind.
+Consider the proposition:
 
-In conclusion, unless it's conceded that properties exist, there is no way to account for the fact that there are principled relationships of any kind. And in fact those who deny that properties exist tend not to grant that there exist any such relationships. Those who deny the existence of properties tend to be empiricists. Since empiricists cannot grant the existence of things, such as properties, that cannot be seen or otherwise known (more or less) directly on the basis of observation, they end up denying that anything has any bearing on anything. (See Chapter 18.)
+2. Tommy is snoring.
 
-1.3 Logic property-based, not set-based (continued)
+Let D be the property of being a snoring Tommy. It is obvious that:
 
-Let S1 be the set containing the smallest number greater than zero that is divisible by two, and let S2 be Fred's favorite number, which happens to be the number two. S1 and S2 are the same set, and the statement:
+1. Tommy is smoking
 
-(1) x is a member of S1
+and
 
-is therefore identical with the statement
+2. Tommy is snoring
 
-(2) x is a member of the set that contains the number two and doesn't contain anything else;
+have much in common. They have in common the constituent Tommy (or, in any case, something corresponding thereto). They have in common the property of being a Tommy who is doing something (in other words, they have in common the property of being identical with a thing x such that x is identical with Tommy and such that, for some y, x is doing y); and they also have in common the property of being a thing that is doing something (in other words, they have in common the property of being a thing x such that, for some y, x is doing y).
 
-and both statements are identical with
+In light of this, consider some instance of D. In other words, consider the kind of property-instance, the kind of mass-energy distribution, on which the truth of 2 supervenes. That instance will, of course, suffice for the existence of Tommy, as will an instance of C. But will those instances, in virtue of that fact, have some discrete part in common? Unlikely. In neither case do we have Tommy simpliciter. We have Tommy smoking (while sweating profusely and worrying about his algebra test and his nascent nicotine addition, all the while talking with his cousin Albert); in the other we have Tommy snoring (while having terrible dreams about his future as a second string pitcher on a mediocre team). There is no such thing, in either case, as Tommy simpliciter. There is only Tommy doing this or that, having this or that property. A corollary is that two situations that comprise Tommy do not, in virtue of that fact, have in common some discrete, isolable entity. So while it is true that C and D both comprise Tommy, the one does not, in comprising him, have a discrete constituent in common with the other.
 
-(3) x is a member of S2.
+But now we must consider what we've said about the composition of 1 and also what follows, by obvious extensions of what we've said about 1, about 2. 1 is a set S whose members are:
 
-Thus, anything entailed by any one of those statements is entailed by each of the others, and anything that entails any one of those statements entails each of the others. Thus, (1) entails:
+a: the property of being Tommy
 
-(4) x is less than twenty,
+b: the property of smoking
 
-and so do (2) and (3). And
+c: the property of being a smoking Tommy
 
-(5) x is a whole number greater than one but less than three
+And, by similar reasoning, 2 is a set S whose members are:
 
-entails (1), and it also entails each of (2) and (3).
+a: the property of being Tommy
 
-But the statement:
+b: the property of snoring
 
-(6) x has the property of being Fred's favorite number
+c: the property of being a snoring Tommy
 
-entails
+S and S do have well-defined, discrete parts in common. Indeed, they have in common precisely what is had in common by:
 
-(7) x has the property that Fred is aware of its existence,
+1. Tommy is smoking
 
-but (1) doesn't entail this, and neither do (2) or (3). And
+and
 
-(8) x has the property that it is a number that is preferred by Fred to every other number that Fred has considered
+2. Tommy is snoring.
 
-entails (6), but it doesn't entail (1) or (2) or (3). It follows that properties cannot be identified with sets of their instances without mutilating the most basic principles of logic.
+If we were to be really precise about it, we'd say that each of S and S comprised, not only a-c, but also
 
-"But surely that's wrong," one will say. "(1) is the statement that x is a member of the set that contains the smallest number divisible by two (and nothing else)," and (2) is the statement that x is a member of the set containing Fred's favorite number (and nothing else). So I don't see how (1) and (2) could entail, and be entailed by, the same things; nor do I see how (1) and (6) could entail, or be entailed by, different things."
+d. the property of being a Tommy that does something (i.e., the property being a Tommy that does something or, in any case, has some property),
 
-If the expression "the set containing Fred's favorite number" is taken in this way-in other words, if it's taken in such a way that (1) and (6) are equivalent, whereas (1) and (2) are not-then the word "set" is going proxy for the word "property." If by "the set containing Fred's favorite number" you mean, not "the set containing the number two," but instead "any set, whatever its membership, that comprises Fred's favorite number," then what you mean by "the set containing Fred's favorite number" is: "any set that is generated by the property of being Fred's favorite number." But in that case, when you make statements about "sets," you're really talking about properties.
+and also
 
-1.4 The axiom of extensionality
+e. the property of being a something that does something (i.e., the property being a something that does something or, in any case, has some property).
 
-It may be obvious at this point that properties aren't identical with sets of their instances. But this now obvious point is easily extended to reveal the futility of attempts to show that properties, if existent, are spatiotemporal. But in order to make the needed extensions, we must take a very quick detour through a bit of set theory.
+Let's look at 1 for a second. It immediately and formally implies:
 
-Two very different properties can be co-extensive. Two properties are co-extensive if any instance of the one is an instance of the other. But different sets cannot have the same members. This is known as the axiom of extensionality. Since different properties can generate the same set, properties aren't identical with sets of their instances. We'll revisit this point later in this chapter. So if S1 is a set and S2 is a set, then S1 is identical with S2 if and only if nothing is a member of the one that isn't also a member of the other. A set whose members are x, y, and z can't fail to have those members any more than it can fail to be itself-indeed, for it to fail to have those members would be for it to be fail to be itself. Thus, sets are individuated by their memberships. This principle is sometimes known as the axiom of extensionality.
+i Tommy smokes;
 
-A corollary of this axiom is that a set's membership is frozen-frozen, indeed, in two senses. First, it's temporally frozen. Sets don't gain members and they don't lose them. Second, it's modally frozen. If a set's actual members are x1...xn, it couldn't possibly exist without having exactly those members.
+ii something smokes;
 
-This may at first seem patently false. "Surely the set of people changes from year to year; people are born; people die." This is the wrong view. The right view is that some one property-that of being a person-generates different sets at different times. So really there is no such thing as the set of people. There is the set of people at 3:00 p.m. April 28, 2009, the set of people at 3:01 p.m. April 28, 2009, etc.
+iii Tommy does something;
 
-And if S is the set of people-in other words, if it's the set that contains you, me, Barack Obama, etc.-S couldn't possibly exist in a universe in which one of us three didn't exist. Of course, there could be people in a world where one of us didn't exist. And, in that world, the property of being a person would generate a set. But that set wouldn't be S. It would be some other set.`
+iv Tommy exists;
+
+v something does something.
+
+And 2 immediately implies:
+
+i Tommy snores;
+
+ii something snores;
+
+iii Tommy does something;
+
+iv Tommy exists;
+
+v something does something.
+
+Now let's look at S and at S. The members of S are:
+
+I The property of being Tommy
+
+II The property of smoking
+
+III The property of being a Tommy that smokes
+
+IV The property of being a Tommy that does something
+
+V The property of being a something that does something
+
+The members of S are:
+
+I The property of being Tommy
+
+II The property of snoring
+
+III The property of being a Tommy that snores
+
+IV The property of being a Tommy that does something
+
+V The property of being a something that does something
+
+Having identified 1 with S and 2 with S, everything we know about those propositions-about what they entail, about what their components are, and about how their higher-level components are "forged" out of their lower level components-is accounted for.
+
+2.3 Another desideratum satisfied by our analysis
+
+Many semanticists today hold that Plato and Socrates are veritable constituents of the propositions that concern them. So according to Kaplan (1989),who is following and agreeing with Russell (1903), Timmy-the person, not some Fregean concept thereof-is a constituent of both 1 and 2. Other adherents of this view are Scott Soames (2003), Nathan Salmon (2005), and Robert Moore (1995). (Opponents are J. Searle (1983), M. Dummett (1973), and-with some very heavy reservations to be stated later-the present author.)
+
+There is a rather serious problem with this view. Consider, not 1 or 2, but rather:
+
+3. Plato snores.
+
+At this point in time, Plato doesn't exist. So if he's a (necessary) constituent of 3-if, in other words, 3 exists only if Plato does-then 3 doesn't exist. Salmon and Soames, both of them hard-line direct reference theorists, deal with this by taking a desperate measure, viz. by saying that 3 exists and that its existence constitutively depends on Plato's existence and that these two positions can be reconciled with each other-that, more specifically, they can be reconciled by saying that 3 exists, albeit as a non-existent proposition.`
     },
     {
       id: "section-3",
       title: "Section 3",
-      content: `"But isn't the axiom of extensionality just a matter of convention? Couldn't we stipulate that sets could lose and gain members?" If we used the word "set" in this way, it would become a proxy for the word "property." To say that the "set" of humans changes every time someone is born or dies is to say that, at any given time, this set's membership is determined by what it is that, at that time, has the property of being human. So, while there's nothing wrong with using the word "set" in this way, it isn't an option for somebody who wishes to replace properties with sets.
+      content: `This is not necessary or plausible or helpful. 3 exists. Plato does not. But the property of being identical with Plato, whatever it is, does exist. What is it to be Plato? To be Plato is, perhaps, to be a causal sequence that is initiated by the fertilizing of a certain egg by a certain spermatozoa. To be Plato is, perhaps, to have a soul or mind of a certain kind. What we know is that, if something is Plato, its being Plato supervenes on something probably having to do with the mass-energy distribution in the cosmos-on its mode of origination, on the quotient of spiritual energy in the particle-interactions that constitute it, on who knows what. In any case, even though Plato does not exist, the property of being identical with Plato does. That's why I can meaningfully, not to mention correctly, say "I am not Plato" or, equivalently, "I don't have the property of being identical with Plato." And it's also why we can meaningfully, and presumably correctly, say that Plato does not exist. For, in making such a statement, we aren't picking out a non-object-which would, having been picked out, ipso facto cease to be a non-object-and then saying of it that it doesn't exist. We are saying of an existing property, viz. that of being identical with Plato, that it is uninstantiated.
 
-Having taken care of these technical preliminaries, let us move on to matters of substance. If some piece of copper happens, at a given time, to be conducting electricity, it's because of what is going on right then and there. The fact that there exists some other piece of copper in some remote galaxy is irrelevant. But if S is the set of all pieces of copper, the existence of that other piece of copper is relevant to S's existence. Sets are individuated by their memberships. (The set consisting of Smith, Larry, and Sally ceases to exist if Smith does.) So if, for some reason, the universe hadn't begotten that other piece of copper, then S wouldn't exist. But what difference would that make to the fact that this piece of copper is conducting electricity? None.
+But our analysis is still consistent with the heart of direct-reference-theory, this being the idea that, for some x such that x is identical with Plato, the proposition meant by "Plato snores" is true just in case x snores, it being completely irrelevant what properties (other than being a snorer) x has. (The Fregean indirectreferentialist holds that for "Plato snores" to be correct is necessary that, for example, a unique great philosopher to die of hemlock-poisoning snore.) It is clear why our analysis is consistent on this matter with the viewpoint of the direct referentialist. According to our analysis, 3 is true exactly if the following properties are instantiated:
 
-Any given thing belongs to many different sets. What those sets are is only as good an indicator of how that thing is as it is an indicator of what properties that thing has. If S is the set of people who actually exist, then S doesn't exist in a world W that where Dick Cheney doesn't exist but is otherwise exactly like our world. But what difference does that make to my life-path in W? None. So far as you can learn anything about me from the fact that I belong to the set of humans, it's because, in learning this, you are learning that I have the property of being human.
+a. the property of being identical with Plato
 
-Everything just said about sets can be said of any entity that is constituted by property-instances. Suppose, for argument's sake, that there is a "scattered object" consisting of all and only those human beings in existence. (This is a popular view among philosophers.) Just replace each occurrence of "set" in the argument just given with "scattered object consisting of all and only human beings," and the resulting argument shows that the property of being a person isn't identical with that set. (Also, we'll see in the next section that, setting aside properties that have only one instance, there are no spatiotemporal entities that can be identified with a given property's instances. There are no "scattered objects.")
+b. the property of snoring
 
-2.0 Arguments against Platonism
+c. the property of being a Plato who snores
 
-It is seldom denied that there are instances of properties, but it has often been denied that there are nonspatiotemporal entities. But it's hard to see (i) how there could be instances of properties without there being properties themselves, and it is also hard to see (ii) how properties could be given spatiotemporal coordinates.
+d. the property of being something that snores
 
-Opponents of Platonism respond either by saying that (i) involves some sort of logical or linguistic trickery or by saying that properties can be identified with spatiotemporal entities. Let us now consider how anti-Platonists defend their view.
+e. the property of being something that does something (or has some property)
 
-2.1. Argument #1 against Platonism
+It is readily seen that, on our analysis, there is some x, such that x is Plato and such that 3 is true exactly if x snores, it being irrelevant what other properties x has. This is exactly what the direct-referentialist holds. At the same time, our analysis guarantees the existence of the proposition that Plato snores-after all, the property of being Plato exists, even though it is now uninstantiated. So our analysis of that Plato snores gives the direct-reference-theorist the truth conditions that she wants and that (given certain compelling arguments due to Kripke 1980 and Soames 2003, 2004) she probably deserves. At the same time, our analysis doesn't put the direct-reference-theorist in the awkward, logic-bending position of having to say that the proposition that Plato snores exists despite the failure of existence of entities on whose existence its own existence is constitutively dependent.
 
-Not every word in a sentence corresponds to some entity in the world. If I say "for the sake of all that is good, make sure you give at least some money to charity" the word "sake" doesn't denote anything-there aren't such things as sakes, after all-even though, being a noun, the word "sake" has the same syntactic function as words that do have denotations.
+<div id="section-2-1">3.0 Molecular propositions</div>
 
-We can develop this point by taking a brief tour through linguistic theory. It seems fairly clear that not all expressions refer to things. Consider words like "of," "and," "the," "nonetheless." It's hard to believe that these words are comparable to "Smith," "Jones," and "cow." The medievals referred to expressions like "Smith" and "Jones" as "categorematic" expressions, and to expressions like "of" and "the" as "syncategorematic" expressions. A syncategorematic expression is one that doesn't refer to anything and whose linguistic function is strictly syntactical. Contemporary linguists make a similar distinction: they distinguish between "lexical" and "non-lexical" items: the former include "Smith," "Jones," "red," and "cow"; the latter include "the," "of," and "nonetheless." A lexical item is one that has a referent; a non-lexical item is one that does not, and whose purpose is strictly syntactic. (In other words, the purpose of a non-lexical tems is simply to facilitate the unification of lexical items to form larger lexical items.)
+(Because this section and the three that follow it are more technical than substantive, I suggest skipping straight to Section 4.0 on a first and probably a second reading.) Our analysis applies to molecular propositions no less than to atomic propositions. But making this transposition go through will involve a certain amount of sensitivity to details and technicalities. A certain amount of "engineering," as opposed to philosophy "proper," will be needed.
 
-Even though there are many expressions that appear to denote properties, they are really syncategorematicor non-lexical expressions. Words like "red" or "the property of redness" don't refer to anything. This is not to say that they are not meaningful. "Of" is meaningful, even though it doesn't denote anything, and the same is true of "the property of redness."
+<div id="section-2-1">3.1 Existence-claims</div>
 
-This argument evaluated: Expressions like "red" and "the property of redness" have very different logical properties from expressions that are known to be syncategorematic. If I know that:
+In keeping with tradition, I will treat generalizations as molecular propositions. So:
 
-(1) x is red
+4. something snores
 
-is true, then I can logically infer
+is an existential generalization. Given what we've said, the most obvious analysis of 4 would be to say that 4 is the property of snoring (or a set whose sole member is that property) and that 4's being true is identical with that property's being instantiated.
 
-(2) There exists some color or other that x has.
+That would not be the correct analysis. Even though 4 is true just in case the property of snoring is instantiated, 4 is not identical with that property and its truth is not identical with that property's being instantiated. We know from Frege that 4, unlike the property of snoring, has a rather distinctive decompositional structure, and that 4 thus consists of (at least) three or four constituents. (Note: In this context, by an "instantiated function," I mean a proposition-form at least one of whose members is correct. Thus x snores is such a function. An "instance" of a function is anything satisfying it. So, supposing that he snores, Smith is an instance of the just-mentioned function. A "propositional form" may be thought of as a class of propositions all of the same form.)We also know from Frege what the first two constituents are:
 
-This inference involves affirming the existence of the thing meant by the term "red." Many inferences have this structure. Given:
+a. the property of snoring
 
-(3) Fred is smart but Larry is not,
+b. the property of being instantiated
 
-I can infer that
+In light of what we've already said, it is not hard to generate some (if not all) of the remaining constituents of 4, these being:
 
-(4) there exists some property that Fred has that Larry lacks.
+c. the property of being an instantiated function each of whose instances snores
 
-Words like "of" don't behave in a comparable manner. Consider:
+d. the property of an instantiated function each of whose instances has some property or other
 
-(4) There is a picture of Paul on the mantelpiece; nonetheless, I don't think that the owner of the mantelpiece likes Paul, since the picture is an extremely unflattering one.
+Let S be a set containing all and only a-d. 4 will be true iff a-d are instantiated. So, from the viewpoint of truth-conditions, there is no barrier to identifying 4 with S or to identifying 4's being true with S's members being instantiated. Further, 4's structure is easily mapped onto S's. 4, if true, entails that there exists some property that has some instances; that there exists at least one snorer; that at least one property is instantiated; and that at least one property exists. And all of this is precisely what S's members' being instantiated involves.
 
-I can make many inferences from (4), but not a single one involves affirming the existence of something meant by "of" or "nonetheless."
+Now consider the proposition:
 
-So it is not easy to make a case that words like "smart" and "red"-words that denote properties-lack referents and are really to be thought of on the model of purely syntactic terms like "of."
+5. Something smokes.
 
-There is another problem with Argument #1.Words are themselves universals. The word "red" isn't identical with this or that ink mark or burst of noise. Given any inscription or burst of noise-given any spatiotemporal entity-that word can exist even if that spatiotemporal entity is destroyed. When you erase an inscription of the word "red," you don't erase the word itself. Inscriptions of words, and spoken utterances of them, are instances of words, not words per se. Words themselves are properties of such physical entities. We'll pick this up later.
+By reasoning similar to that just given, the constituents of this proposition are:
 
-2.2 Argument #2
+a. the property of smoking
 
-Although properties exist, they are identical with spatiotemporal entities. The property of being a rock is identical with the set of rocks. And the set of rocks is a spatiotemporal entity. That set, after all, is simply a very spread out object that consists of rocks.
+b. the property of being instantiated
 
-This argument evaluated: (The first two paragraphs of this section repeat many of the points made in Sections 1.0-1.5.) This answer is no good. Sets are abstract objects. They don't have space-time coordinates. The set of rocks is not some big rock and it isn't some big object consisting of rocks separated by stretches of empty space. If all the rocks in the world move to some new place, and none are destroyed, the set of rocks hasn't changed at all: it is the same as it was before. But, under those circumstances, any object consisting of all the rocks in the world has changed: it has acquired a new location (or, in any case, it has undergone an internal structural change).`
+c.* the property of a function each of whose instances smokes
+
+d. the property of a function each of whose instances has some property or other
+
+We know pre-theoretically that 4 and 5 have certain constituents in common (e.g., the property of being instantiated or, in any case, some property expressed by "something"). Our analysis of 4 and 5 validate everything we know, theoretically and pre-theoretically, about the decompositions and logical forms of the propositions.
+
+<div id="section-2-2">3.2 Negative non-quantified propositions</div>
+
+Before considering "nothing snores," I want to consider a negative, but non-quantified, proposition:
+
+6. Timmy is not smoking,
+
+in other words,
+
+6. It is not the case that Timmy is smoking.
+
+(The reason for the underlining will be clear in a moment.) The two immediate constituents of 6 would appear to be "It is not the case" and "that Timmy is smoking." But there's a problem here. We have said that propositions are sets of properties that are true when instantiated. In any case, this is what we have said about atomic propositions and, for uniformity's sake, this is what we must say about molecular propositions. But if we say that, in 6, the underlined proposition is instantiated-that is, that all its members are instantiated- then that Timmy is smoking will be true and 6 will be false and indeed self-negating.
+
+Not-P is true just in case P is false. So "not" can be thought of as expressing a function that assigns truth to all and only false propositions or (what, in this context, is scarcely different) as a property of all and only false propositions.`
     },
     {
       id: "section-4",
       title: "Section 4",
-      content: `A set is a mathematical entity; it has no location and is defined entirely by its formal properties. Where its members are, and what they are doing, is irrelevant (so long as its members don't cease to exist). But any object that is actually composed of all the rocks in the world is affected by the movements of their members, and thus cannot be identified with sets. (Of course, it is unclear whether there is such an object-an issue we'll revisit shortly-but what is clear is that if there is, then it is affected by movements of the kind just described.) Thus, sets aren't spatiotemporal entities. Consequently, they are themselves Platonic entities. So one is conceding the truth of Platonism, not undermining it, by identifying properties with sets.
+      content: `<div id="section-3">For the reason given a moment ago, we don't want to say that that Timmy is smoking is a constituent of 6, and will instead say that the property of being identical with that proposition is such a property. We will also say that the property of being a false proposition is such a constituent. Then we synthesize those two components into the property of being the false proposition that Tommy is smoking. That property, it will be noticed, is instantiated exactly if the proposition that Tommy is smoking is false. So, according to our analysis, the constituents of 6 are:</div>
 
-Aware that, for the reasons just given, sets cannot be identified with sets, philosophers of an anti-Platonist bent have sometimes chosen to identify properties with what are referred to by contemporary philosophers as scattered objects.
+a. the property of being a false proposition
 
-What is a scattered object? Ordinary objects are geographically and dynamically cohesive. Consider your back-pack. If you move one of the straps ten feet across the room, you have moved the whole bag across the room (unless, of course, you've damaged the bag in some way). And even though (at the microscopic level) the bag consists mostly of empty space, all of its parts occupy one, fairly compact, relatively continuous region of space-time.
+b. the property of being identical with the proposition that Tommy is smoking
 
-Now consider all the rocks in the universe. Those rocks clearly don't constitute a dynamically or geographically integrated unit. Supposing that those rocks collectively constitute any object at all, the object they constitute is a "scattered object." In general, a scattered object is one that lacks the cohesiveness and dynamic integrity of ordinary objects. According to some anti-Platonists, properties are scattered objects. Is this correct?
+c. the property of being identical with a proposition that is false and that is identical with that Tommy is smoking.
 
-No. There are no scattered objects. The very concept of such a thing is an incoherent one. In Chapter 16, we'll see why. Here's an outline of what we said. If spatially disjoint entities are to constitute a single spatiotemporal object, their interactions must be characterized by a certain regularity and predictability. Since it cannot be known without doing empirical research whether the various rocks in the world have this property, it cannot be said whether there is some "scattered object" consisting of all the rocks in existence.
+Let S be the set containing all and only a-c. Let us consider what happens when each of S's members is instantiated. First, suppose that c is instantiated. In that case, there is an instance of a proposition that is false and that is identical with the proposition that Tommy is smoking. So 6 is true just in case c is instantiated. Since, if c is instantiated if the other members of S are instantiated, it follows that 6 is instantiated if and only if each of the members of S is instantiated. Thus, there are, as of yet, no bars to identifying 6 with S and 6's truth with S's members' being instantiated.
 
-But even if scattered objects do exist, properties aren't identical with them. Let R be some scattered object composed of all the rocks in the universe. If you destroy half of the rocks in the world, you have changed the just-mentioned scattered object. But you haven't changed the conditions that a thing must satisfy to be a rock. (To be a rock, a thing must still have a certain microstructure, or whatnot.) Therefore, you haven't changed what it is to be a rock or, consequently, the property of being a rock. So, by Leibniz's Law, that scattered object, if it even exists, cannot be identified with the property of being a rock. Given any other property, the same points mutatis mutandis show it not to be a scattered object.
+Next, suppose that b is instantiated. In that case, the property Tommy is smoking exists-but it isn't necessarily true. And if 6 should be true-which, according to our analysis, would mean that all of a-c were instantiated-we'd be stuck with the existence, but not the truth of the proposition that Tommy is smoking. Which is precisely what we want.
 
-2.3 Argument #3: The third-man argument
+Finally, suppose that a is instantiated. In that case, the property of being a false proposition is instantiated. And, of course, if 6 is true-if, in other words, the members of S are all instantiated-then that property is instantiated. Which, again, is precisely what we want.
 
-According to Platonism, any given spatiotemporal entity is an instance of at least one property, and for two spatiotemporal entities to resemble each other in some respect is for there to be some property of which each is an instance. Presumably, properties must resemble their instances. For example, the property of being triangular must itself be triangular. Bearing this in mind, let T be the property of being triangular, and let x be an arbitrary triangle. If Platonism is correct, it follows that there is some property T1 such that T and x are both instances of T1 and such that it is in virtue of their both being instances of T1 that they are triangular. Given that, according to Platonism, properties resemble their instances, it follows that T1 must resemble each of T and x. In other words, T1 must be a triangle. It follows that, if Platonism is correct, there must be some property T2 such that each of T1 and T and x is an instance of T2 and such that it is in virtue of their being instances of T2 that they are triangular. And so on ad infinitum. Were they to exist, properties would be useless, since the very questions that arise in connection with their instances arise in connection with them.
+Thus, our analysis is consistent with most of our pretheoretic intuitions about the decomposition of 6. (The one exception that being that, where our pre-theoretic intuition wants to that Tommy is smoking in 6, our analysis puts the property of being identical with that proposition in its place.) And our analysis is also inconsistent with the logical properties of 6.
 
-This argument evaluated: Consider the property of being spatiotemporal. If Platonism is right, that property is not itself spatiotemporal and, in the relevant sense of "resemble," it doesn't resemble its instances. Here is another example. To be triangular is to have a certain shape. Only things that are in space have shapes. The property of triangularity is not in space and, therefore, doesn't have a shape and, therefore, isn't an instance of itself. TMA succeeds in showing that instantiation isn't resemblance. This means that it succeeds in proving nothing, given that it's inherent in Platonism that instantiation not be resemblance.
+3.3 Quantified propositions revisited
 
-2.4 Argument #4: the argument from the causal impotence of properties
+Consider:
 
-Properties lack causal powers. For this reason, they can serve no explanatory function. To explain something is to show how it came about. Being causally impotent, properties can't make anything come about. Therefore, there is no reason to posit them.
+7. Everything snores.
 
-This argument evaluated: Properties do indeed lack causal powers. Causes are necessarily in space and time. To be a cause is to induce change. Changes and their causes are ipso facto in space-time.
+By reasoning similar to that already given, the main constituents of this are:
 
-But this is no reason to think that properties are explanatory deadwood or, therefore, that there's no good reason to believe them to exist. Not all explanation is causal explanation. Some explanation is what we call analytic or conceptual. There are as many even numbers as there are whole numbers. (This is a theorem of set-theory.) How is this to be explained? Even though the even numbers are a subset of the whole numbers, it is possible to put the two sets of numbers into a one-one correspondence. Since, whenever two sets can be put into such a correspondence they have the same number of members, it follows that the set of even numbers has as many members as the set of whole numbers.
+a. the property of snoring
 
-This explanation is not causal. It explains a truth not by identifying its causal antecedents, but by delineating the structures of concepts. Many explanations are like this. You ask me: "Why can't someone know something without having any form of awareness?" I answer (correctly) by saying: "because knowing something involves having a true belief, and a belief is a form of awareness." This explanation identifies conditions that are conceptually, not causally, necessary conditions for knowledge. Like this explanation, Plato's theory isn't a causal theory, and it's therefore irrelevant that properties aren't in space-time.
+b. the property of being universally instantiated
 
-2.5 Argument #5 (a variant of #4): the argument from the causal theory of knowledge (CTK)
+c. the property of being identical with a universally instantiated property that is identical with the property of snoring
 
-For x to know of y, y must have causal effects on x. You can see the dog only because the dog has certain effects on you-light bounces off its fur and hits your eyes. You can know about Socrates only because, long ago, Socrates made various noises, which were transcribed, and copies of those transcripts made their way to. So it is only because there is a causal process linking Socrates to you that you know about him and are able to have thoughts about him.
+Of course, c is a property each of whose instances is an instance both of (a) the property of snoring and (b) of the property of being universally instantiated.
 
-Properties don't have effects on anything. They don't initiate or otherwise participate in causal processes. So we can't know about them, even if they exist. So there is no good reason to suppose that they exist.`
+Let us now consider:
+
+8. Nothing snores
+
+I will treat this is as the negation of 5. I will treat it, in other words, as:
+
+8: It is not the case that something snores.
+
+For reasons now already clear, the constituents of 8 include (but are not confined to):
+
+a. the property of being a false proposition
+
+b. the property of being identical with the proposition that something snores
+
+c. the property of being identical with a false proposition that is identical with the proposition that something snores
+
+Notice that, if c is instantiated, so are b and a. And notice that, if c is instantiated, then the proposition that something snores is false. Finally, notice that c is related to a and b in the usual way-any instance of 6 is an instance both of (a) the property of being a false proposition and (b) the property of being identical with that Tommy smokes.
+
+3.4 Non-quantified molecular propositions
+
+Let's finish up by considering two non-quantified molecular propositions. Consider the sentence:
+
+9. Tommy is smoking or Tommy is snoring
+
+9 can be seen as saying of a certain pair of propositions (namely, that Tommy is smoking and that Tommy is snoring) that at least one of its members is true. I thus see 9 as consisting of:
+
+a. the property of disjunction
+
+which in this context we may regard as the property of being a pair of propositions at least one of which is true, and
+
+b. the property of being identical with a pair of propositions, such that one member of that pair is that Tommy is smoking, the other member being that Tommy is snoring.
+
+Of course, 9 could be false even if both a and b were instantiated. (This would be the case in any world where both Tommy is smoking and Tommy is snoring were false, but where some disjunction or other was true.) So, for now familiar reasons, we must look for a third constituent, where that constituent must be a property c such that each instance of c is (i) an instance of a pair of propositions at least one of which is true and is also (ii) an instance of a pair of propositions, one them being that Tommy is smoking, the other being that Tommy is snoring. So our final properties are:
+
+a. the property of being a pair of propositions, at least one of which is true
+
+b. the property of being a pair of propositions, one of them being that Tommy is smoking, the other being that Tommy is snoring
+
+c. the property of being a pair of propositions, at least one of which is true, and at least one of which is that Tommy is smoking and at least one of which is that Tommy is snoring
+
+Of course, if c is instantiated, then so are b and c. And if c is instantiated, then either Tommy is snoring or Tommy is smoking. So c, and therefore a-c, are instantiated exactly if 9 is true. So if S is the set containing a-c, then 9 is true iff all of S's members are instantiated.
+
+We've thus made it clear (i) what it is for something to be a "constituent" of a proposition, (ii) what it is for an argument to "saturate" a function, (iii) more generally what it is for two propositional constituents to "synthesize" into a third constituent, (iv) what it is to be a proposition, and (v) what it is for a proposition to be true. And our analysis is to a non-trivial degree (though not completely) consistent with what pretheoretic intuition and common sense have to tell us about propositions.
+
+<div id="section-4">4.0 The Russell-Kaplan-Salmon analysis of propositions</div>
+
+According to Russell (1903), Salmon (1986), Kaplan (1989), R. Moore (1995), J. Perry (1996), J. King (1996, 1997), to name but a few, a proposition is some kind of "structure" consisting of "objects and properties." So, according to this view, the proposition expressed by (tokens of) "Socrates is bald" is some kind of structure consisting of Socrates-the man himself, not some property that he has or some concept that he satisfies-and the property of baldness. It is usually said that the structure in question is an ordered pair. At least part of the reason for is that different propositions seem capable of having the same parts (cf. Brutus killed Caesar and Caesar killed Brutus). And unless the sets with which propositions are identified have some kind of ordinal structure, distinct propositions (e.g., the two mentioned in the last parenthesis) will collapse into one another. Thus Socrates is bald is identified, not with (Socrates, baldness), but instead with or with the >, or some such.
+
+4.1 Problems with this view
+
+The ordered pair isn't true or false. Neither is the ordered pair >. Given that these ordered pairs aren't true or false, why is >rue or false? There's no denying that we could use the corresponding expression (viz. ">") to express the proposition expressed by the sentence "Socrates is bald." We could obviously invent a code whereby ">" meant Socrates is bald. But this fact tells us little, if anything, about the structure of the corresponding proposition that we didn't already know from the fact that it can be expressed by "Socrates is bald."
+
+4.1.2 Another concern`
     },
     {
       id: "section-5",
       title: "Section 5",
-      content: `This argument evaluated: Seeing a dog does indeed involve the dog having effects on you-it involves your eyes being disturbed by photons bouncing off of the dog. But, in and of themselves, those photonic disturbances are lifeless and informationally empty. If they were to hit a rock, vision wouldn't result. The photons responsible for those disturbances don't contain little dog images. You have to read such information into them. Your mind must extract such images from them; and to do this, your mind must have some way of interpreting those disturbances. The knowledge needed to interpret these disturbances cannot come from sense-perception, since that knowledge is itself a prerequisite for sense-perception. This entails that, in at least some cases, it isn't through a causal process that the knower becomes aware of the known. It also entails that a prerequisite for the very existence of sense-perceptions, or indeed of any mental activity that results from causal exchanges with the world, is knowledge of properties. Why does it entail this? Because, were it not for a grasp of what it is for a thing to have the property of having this or that shape, or being this or that distance from one, or having this or that color, one couldn't interpret the radiation-induced disturbances of one's sensory receptors in the way needed to generate sense-perceptions.
+      content: `Obviously the brackets are meant to be symbolic of some kind of order that holds among Socrates and baldness (and the relation of having). But what is that ordinal relation? If that ordinal relation bears no resemblance to the relation that would actually be had by Socrates, in a situation where he was bald, with respect to the property of baldness, then it wouldn't be clear why what relation was the right one: some kind of reason-the likes of which have never been provided by advocates of this model-would have to be provided why that particular ordinal relation was the right one. So, thus construed, the analysis in question is highly programmatic. On the other hand, if that relation is the very relation that would be had by Socrates, with respect to the property of baldness, in a situation where he was bald, then Socrates' baldness-his actual baldness-would be built into the very existence of the proposition that he was bald. In other words, the proposition that Socrates is bald would, by virtue of its own configuration, make him bald, and would thus predetermine its own truth. But obviously the truth of Socrates is bald isn't self-determining. Basically, if a theory requires propositions to model facts too well, then that theory wrongly requires contingent propositions to be true; but a theory runs the risk of arbitrariness if the relations that, according to it, hold among a proposition's parts are not in any intuitive way counterbalanced by the facts that, if that proposition were true, hold among the components of the corresponding fact. If we turn the proposition Socrates is bald into a model consisting of Socrates standing in the relation of having with respect to baldness, then the proposition itself is the fact of Socrates' being bald, and no way is left open for the obvious possibility that it might be false. At the same time, it would be easy to render overly tenuous and schematic the relationship between, on the one hand, the fact of Socrates' being bald and, on the other hand, the relationship that, in the proposition that Socrates is bald, Socrates bears with respect to baldness. This mistake is, I believe committed by the theory according to which that proposition is identical with ordered pair >. The relation borne that, in that structure, Socrates bears with respect to baldness is, it seems to me, too schematic-too without any counterpart in the fact that, supposing that proposition true, makes it so.
 
-2.6. Argument #6: Conceptualism
+4.1.3 Another problem
 
-If they exist, properties are identical with mental representations of some kind or other-presumably, with thoughts about rocks or, in any case, with categories created by the mind that help it upload and process sensory information.
+Though it is now false, the proposition Socrates is alive obviously exists. What if, unbeknownst to you, your friend Joey died some time during the last five minutes? Surely you wouldn't want to say that the proposition Joey loves to read suddenly ceased to exist. Apart from an acceptance of a certain version of direct-reference theory, there is no reason to accept that view.
 
-This argument evaluated: Since conceptualism is thoroughly evaluated in Chapter 13, I'll be brief. There were rocks before there people. And, back then, rocks were similar to one another in ways that they weren't similar to bats and stars and other non-rocks For two things to be similar to one another in a certain respect is for there to be some property that they both have. So for two rocks to resemble each other in some respect is for there to exist some property that they both have. Thus, before there were human minds, there were properties. Therefore, properties are not products of human artifice.
+Some authors (e.g., Salmon (2005)), do say that Joey loves to read does cease to exist when Joey dies (or that it continues to exist, but only in some curious form-that it exists, but only as a non-existent entity, or some such). The reasoning underlying this extraordinary view seems to be as follows. There is some x-namely, Joey-such that "Joey loves to read" is true exactly if x loves to read. It follows, it is said, that the proposition meant by that sentence-namely, Joey loves to read-must have Joey as a constituent. And from this, it is said, it follows that Joey loves to read ceases to exist when Joey does.
 
-2.7 Argument #7: Resemblance nominalism (RN)
+This reasoning is spurious. If only for argument's sake, let us suppose that, for some x, such that x is Joey, "Joey loves to read" is true iff x loves to read. It doesn't follow that Joey loves to read ceases to exist when Joey does. For, if anything like the view I am advocating is right, it could be that it is not Joey per se, but the property of being identical with him, that is a constituent of that proposition. Our view is consistent with the idea that "Joey" rigidly designates Joey-that there is some x such that x is Joey such that "Joey loves to read" is true just in case x loves to read, it being irrelevant what properties are had by other things. But, according to our view, it isn't Joey per se, but some property that is a constituent of Joey loves to read. That property, which is the property of being identical with Joey, is one that nothing other than Joey could possibly instantiate. (It isn't like the concept bifocal inventor, which could be instantiated by something other than the thing which is its actual instance.) According to our analysis, the proposition that Joey loves to read is true only if that property is instantiated. Thus, there is indeed some x, namely Joey, such that each of Joey loves to read and "Joey loves to read" is true iff x loves to read. But Joey's existence is a pre-requisite for the truth, not the existence,
 
-Let x be some red thing. x's being red consists, not in its being related in some way or other to some non-spatiotemporal entity but in its resembling roses, spots of blood, stop-signs, and other such things. Being red is a relation, not between the spatiotemporal and the non-spatiotemporal but between the spatiotemporal and the spatiotemporal. In general, to have a property phi isn't to bear some relation to some other spatiotemporal entity.
+of that proposition. So, unless one maintains (implausibly) that the property of being identical with Joey can exist only if it is instantiated, it follows that Joey loves to read doesn't cease to exist when Joey does.
 
-This argument evaluated: For two otherwise dissimilar square-shaped objects to resemble each other in respect of shape is for there to exist some shape, and therefore some property, that they both have. For two otherwise dissimilar red objects to resemble each other in respect to shape is for there to exist some color, and therefore some property, that they both have. There is no such thing as mere resemblance; there is only resemblance in this or that respect. For two things to resemble each other in a given respect is for there to exist a property that they share, and resemblance nominalism therefore collapses.
+Like the present author, Frege held that it wasn't Socrates per se that was a part of the proposition Socrates is alive but was instead some concept that Socrates uniquely satisfied. (Frege's analysis is therefore consistent with the fact that "Joey likes to read" holds onto its meaning even if Joey ceases to exist.) But, apart from that, Frege's view is quite as vague as Russell's. Frege was extremely opaque about the nature of the structure of this proposition; and what he failed to provide in the way of clear formulations he tried, unsuccessfully, to make up for with unhelpful terms such as "saturate."
 
-2.8 Argument #8: Conventionalism
+What is good about the Russell-Frege-Kaplan-King view is that it insists that propositions resemble the sentences that express them. So that view is, at least, consistent with the fact that languages can be learned and used. (For, presumably, learning and using languages involves there being systematic ways of hooking up meanings to sentences.) And, as we'll now see, other analyses don't do such a good job of satisfying this requirement.
 
-The only non-empirical truths are linguistic conventions (e.g., "there are three feet in a yard"). Therefore, all non-conventional truths are empirical. Empirical truths register spatiotemporal facts. Conventions, whether linguistic or not, are obviously spatiotemporal entities. Therefore, all truths are spatiotemporal.
+5.0 Propositions as sets of their own consequences
 
-This argument evaluated: Since conventionalism is evaluated in Chapters 1, 13, and 18, we can be brief. Not all non-empirical truths are conventions. It's a non-empirical truth that there are continuous functions that cannot be differentiated at any point. But it's not a convention. Given the symbolic conventions that govern our usage of the relevant words ("continuous", "function," "differentiated", etc.), it follows that the sentence "there are continuous functions that cannot be differentiated at any point" expresses a truth. But this means that it holds in virtue of convention plus some various non-conventional facts. Those facts are not empirical; they don't concern the spatiotemporal world. Therefore, the fact described by that sentence is not spatiotemporal. Further, since that fact concerns logical structures of properties (e.g., the property of being differentiable), it follows that there are properties. Since, as we just noted, that fact is non-spatiotemporal, it follows that properties are non-spatiotemporal.
+For a while, it was widely held (by e.g., Clarence Lewis (1946) and Rudolph Carnap (1934)) that the "intension" of a sentence (which, in this context, we may identify with what we would now call the "meaning" of that sentence or the "proposition" expressed by it) was identical with the class of all propositions that could be inferred from that sentence. So (a natural extension of this view would be that) the proposition John knows that corn is yummy is the class of all propositions deducible from that proposition-for example, John believes that corn is yummy, John knows something, John has some kind of attitude towards the proposition that corn is yummy. There are a few problems with this analysis, some minor, some major. A minor problem is that, as it was stated by Lewis and Carnap, analysis is viciously circular, since many propositions can be deduced from John knows that corn is yummy that involve that very proposition-for example, either John knows that corn is yummy or there are square circles. This particular problem is not, I believe, insuperable, since the position can be amended to avoid it. The right emendation would seem to be: a proposition is identical with the class of all propositions-setting aside that proposition itself, and any propositions having it as a component (e.g., disjunctions of which it is a disjunct)-that can be inferred from it.
 
-3.0 Nominalism
-
-Many medieval philosophers, and some 20th century philosophers, held that properties are identical with words and, therefore, that properties are not spatiotemporal.
-
-But this position is incoherent, since words and linguistic expressions generally are themselves universals or properties. How many words are right below this sentence?
-
-"snow"
-
-"snow"
-
-"snow"
-
-Is it one or three? The answer: there are three instances of one word. To put it another way, there are three s tokens of one word-type. Instances of an expression are called expression-tokens and the expressions themselves are called expression-types.
-
-No one utterance of the word "snow" is identical with that word. It's not as though the word-type "snow" will disappear when the inscriptions of it in the line above this one is destroyed. That word-type is a property of certain deposits of ink (e.g., the ones above) and burst of noise, and those ink-deposits and bursts of noise are therefore instances of that property. This shows that, even if the nominalist is right to replace identify the property of being a rock with the word "rock," he has still conceded the truth of Platonism.
-
-Plus, that property isn't identical with that word. The Spanish word for rock is "piedra." It would be arbitrary to identify that property with the word "rock" but not with the word "piedra." Since "rock" and "piedra" are obviously different words, the nominalist must say that the property of being a rock is not identical with itself, which is absurd.
-
-All of these points aside, it makes no sense to identify that property, or any other, with a word. A thing's being a rock has nothing to do with words; there were rocks before there were words.
-
-4.0 Properties demystified
-
-David Armstrong (1989) says that properties are "ways that things can be." To be round is to be one way; to be square is another. Armstrong's conception of what properties are is a fruitful one; and if it is kept in mind that properties are just ways that things can be, the resistances that we have to accepting their existence crumble.
-
-Nobody denies that there are ways things can be. To say that there are ways things can be is to say that there are possibilities as to how things can be. Not all of those possibilities are actualized. Not everything that could be the case is the case. Now, actualized possibilities are in space-time. But unactualized possibilities- possibilities that never "came true"-are surely not in space-time. So where are they?`
+5.1 Why this view is false`
     },
     {
       id: "section-6",
       title: "Section 6",
-      content: `One could say that they don't exist. But that would be absurd. It's one thing to say that a possibility wasn't (or won't be) actualized; it's a very different thing to say that the possibility itself doesn't exist. It's possible that you will you go to law school. But (let us suppose) you're not going to go to law school (because you're going to pharmacy school instead). Does the fact that you won't go to law school mean that it isn't an option? Surely not. Your situation is very different from that of somebody (e.g., somebody on death-row) for whom it simply isn't an option. So the fact that a path isn't taken doesn't mean that the path doesn't exist; and the fact that a possibility isn't actualized doesn't mean that the possibility itself doesn't exist. So, given that possibilities, even unactualized ones, do exist, we must again ask: where are they? They're not in space-time. The possibility of your going to law school is not in space-time. So that possibility, being outside of space-time and thus being without location, is nowhere.
+      content: `Even so, the position in question isn't very plausible. Consider the class of all propositions that follow from John knows that corn is yummy. That class doesn't have a structure corresponding even remotely to the structure that we would expect that proposition to have, given that it almost certainly has a structure non-trivially similar to that of the sentences that express it. Also, in order to figure out whether a given proposition is a consequence of John knows that corn is yummy, one must grasp that proposition itself. Here's why: The set of propositions that follow from John knows that corn is yummy is infinitely large. One can grasp that set only in the sense that one grasps some rule that generates its members-after all, one obviously cannot grasp them all one by one. And grasping that rule would seem to involve grasping John knows that corn is yummy or some other similar proposition.
 
-At first this may seem alarming, but it ceases to be so if we choose to see possibilities as properties and actualizations of possibilities as property-instances. It thus seems that the presumptive existence of unactualized possibilities provides support for the theory of universals.
+6.0 The possible worlds approach
 
-A story may help clarify the nature of properties. You are a meat inspector. You've just inspected all the meat in slaughterhouse X. None of it passes inspection. All of it was completely rotten. There is obviously a way something would have to be to be a piece of meat that passed inspection; and there is obviously a way something would have to be to be a piece of meat in slaughterhouse X that passed inspection. So when reporting to your supervisor, you say "none of the pieces of meat in X deserved to pass inspection," you're saying: "none of those pieces of meat was the right way." Which is the same as saying: "there exists a way that something would have to be in order to be a piece of meat in X that deserved to pass inspection; but nothing is that way." Which is the same as saying: "the property of being a piece of meat in X that deserved to pass inspection is uninstantiated."
+We now turn to what is nowadays probably the most popular analysis of propositions and, indeed, of modality: the possible worlds analysis. According to possible worlds semantics (PWS), a proposition is necessary (possible) if true in all (some) worlds, and a proposition is a function that assigns truths-values to worlds or, alternatively, is a set of worlds (viz. the set of worlds where it is true). So the proposition
 
-Thus, the property of being a piece of meat in X that deserves to pass inspection isn't a giant piece of meat in the sky. It's simply a way something would have to be in order to be a piece of meat in X that passed inspection.
+grass is green is a function that assigns truth to all the world where grass is green, falsity to worlds where grass is not green, and either assigns falsity to grass-free worlds or assigns them no truth-value at all.
 
-The same is true of the property of being a pink elephant. There are no instances of that property, since there are no pink elephants. But there is a way that something would have to be to be a pink elephant. I know what that way is, and so do you. That's why we both know that, by going to the zoo and spray-painting one of the elephants there, we could make something be that way; and that's why we also know that nothing is that way (or, in any case, that nothing we've ever heard of is that way-maybe some prankster spray painted an elephant). For something to "instantiate the property of being a pink elephant" is simply for it to be that way. So that property isn't some pink elephant in the sky. It's just a way something would have to be to be a pink elephant. And for there to be no instances of that property is simply for nothing to be that way.
+In this context, the first question to ask is: what is meant by the term "world"? Oftentimes, advocates of PWS say that "worlds," as they are using the term, are propositions (or sets of propositions). In that case, as David Lewis (1986) was quick to point out, the PWS slogan that "a proposition is a set of worlds" becomes "a proposition is a set of propositions," which is not only false but viciously regressive, the same thing mutatis mutandis holding of the statement "a proposition is a function that assigns truth-values to worlds."
 
-Properties can be thought of as conditions. The property of being a pink elephant is a condition a thing must fulfill in order to be a pink elephant. Lots of unfulfilled conditions exist. Mary won't marry someone unless he fulfills the following condition: he's a genius who is always friendly and never sleeps and always dotes on her and has a billion dollars. That condition isn't fulfilled by anyone. But the condition exists. Thus, properties that aren't instantiated are just unfulfilled conditions.
+Aware that treating worlds as propositions (or sets thereof) eviscerates PWS, some advocates of that doctrine say that worlds are just that-worlds: concrete objects like our own, "maximal states of affairs." Not, it must be emphasized, properties that, if instantiated, would be worlds. But veritable worlds.
 
-So given that there are unfulfilled conditions, it follows that there are uninstantiated properties. And given that properties exist, even when they have no instances, it follows that, when they do exist, they aren't identical with their instances. The property of being a pink elephant exists, but is currently uninstantiated. If there were to come into being a single pink elephant, which promptly died, the property wouldn't go out of existence. It would still be around. But if it were identical with instances, then it would go out of existence the moment its one instance did.
+6.1 Problems with this approach
 
-5.0 Relations and higher-order properties
+Not too many are going to grant the existence of bona fide alternative worlds. Second, even if they do exist, we can't know anything about them except what we can figure out on the basis of modal knowledge obtained independently of our knowledge of those worlds.
 
-We pointed out earlier that properties have properties. The property of being a bird has the property that there are more instances of it than the property of being a penguin. Actually, any statement can be interpreted as a statement about higher-order properties. "Smith has a dog" is equivalent to "the property of having a dog has the property of instantiated by Smith."
+Lewis (1986) says, correctly, that we don't know about alternative worlds by taking a tour of them. We know about them by considering materials that are available to us here and "employing a principle of recombination"-by, basically, applying modal principles that we already know to hold and then seeing if those principles square with the proposition whose modal status we wish to know (e.g,. there might be square circles in other worlds). But in that case, the worlds answer to us, not us to them. Our modal knowledge is the tail that wags the dog, the dog being these other worlds; and from the viewpoint of explaining (or validating) our modal knowledge, those extra worlds are useless (though there may be other good reasons for positing them).
 
-Higher-order properties are indispensable to scientific and ordinary discourse. If you say "true integrity is rare," you're saying that the property of having true integrity has the property of being seldom instantiated. If you say that ambition is more important to success than ability, you're saying that the property of being ambitious has the property of comparing favorably with the property of having ability in respect to whether, in virtue of having it, its instances are likely to succeed.
+6.2 Other problems
 
-Gottlob Frege (1844-1925) discovered that statements about numbers are statements about higher-order properties. "There are zero penguins in the house" means: the property of being a penguin in the house has the property of being uninstantiated. "There are two penguins in the house" says that the property of being a pair of penguins in the house is instantiated. The number two may be defined as what all pairs of objects have in common. For x to be a pair of objects is for it to be a set S such that there are objects O1 and O2, distinct from each other, that belong to S and such that anything O2 that belongs to it is identical to either O1 or O2. The number two is the property of being such a pair. See Chapter 7.
+The class of worlds where 1 + 1 = 2 is identical with the class of worlds triangles have three sides. But those propositions are obviously distinct, that being why you can think the one without thinking the other. (There's no intensional fallacy here, since propositions are intensions.) In its most primitive form, PWS can't distinguish analytically equivalent propositions. Some advocates of PWS deal with this by saying the following:
 
-Relations may be identified with properties of ordered pairs. There is some property P such that x is taller than y exactly if the ordered pair has P. This conception of what relations are may seem contrived, but it's an extremely useful one, since, without it, the logical forms of many inferences couldn't be identified.
+There are two ways of thinking of what functions are. A function can be thought of as a set of ordered pairs. So, from that viewpoint, the function F(x) = x + 1 just is the set of pairs: , ....And from that viewpoint, F(x) = x + 1 is identical with the function F(x) = x + (90 - 89). This is the extensional view of functions: functions just are the pairs they generate-how they generate them is irrelevant. But the extensionalist view of functions isn't the only one, since there's also the intensionalist view. The intensionalist says that functions are individuated by how they generate the pairs they generate. So, for the intensionalist, for functions to be identical, it is necessary but not sufficient that they generate the same ordered pairs. To avoid falsely identifying distinct, analytically equivalent propositions, PWS must take an intensionalist view of functions. So propositions are functions, and those functions are individuated by their intensions, not their extensions.
 
-6.0 Sets and propositions identical with properties
+There are two problems here. First, this view still demands that there be other worlds. If those worlds are propositions, then we're no further along. If those worlds are concrete, then we're stuck with some useless metaphysical lumber. But leaving those problems aside, the solution just proposed collapses on itself. Propositions are intensions (though not all intensions are propositions-e.g., the propositional function x is a human being is not a proposition, even though it is an intension). This by itself is a problem for PWS since much of its raison d'être is that it replaces intensions, which for various reasons are seen as inimical to scientific thought, with extensions, which are seen as methodologically unimpeachable. So in taking an intensionalist view of
 
-We've seen that properties are not identical with sets of their instances. The main reason for this, we saw, is properties tend to be modally elastic, whereas sets are modally frozen. In other words, a given property (e.g., the property of being a poet) can generate different instances in different worlds, whereas the set of poets is frozen. If Smith is a member of the set of poets in this world, and S is the set of poets in this world, then S doesn't exist in any world where Smith does not (or where Smith does exist but isn't a poet).
+functions, PWS is undermining itself. For, in taking such a view, PWS is letting properties back in-properties are no longer to be identified with sets of their instances. But, by parity of reasoning, propositions needn't be identified with sets of their instances (i.e., with sets of worlds where they hold). So PWS cannot, without arbitrariness, take an intensionalist view of functions; but it cannot, without failing to distinguish between obviously distinct propositions, take an extensionalist view of them either.
 
-But sets still may be identified with properties. Suppose that Smith, Jones, and Brown are the only three poets in existence. Let S be the set of actual poets-that is, the set containing Smith, Jones, Brown, and nothing else. In that case, the statement:
+6.2.1 A similar problem
 
-(1) x is a member of S
+Consider the proposition grass is green. As we know, PWS identifies that proposition with a function (that assigns truth to worlds where grass is green) or with a set of worlds (containing all and only those worlds where grass is green). If it isn't thought of as a set of ordered pairs, that function must be thought of as a rule of some kind. What kind of rule? One that assigns truth to certain worlds on the basis of their satisfying some condition. What condition is that? The condition that, in those worlds, grass is green. So the function in question, understood intensionally, must be understood in terms of the very proposition in question. So unless the advocate of PWS wants to falsely identify 1 + 1 = 2 with triangles have three sides, he must take an intensionalist view of functions, which means that he must circularly understand the functions with which he aspires to identify propositions with the very propositions with which he aspires to identify them.
 
-is equivalent with
+7.0 Conclusion
 
-(2) x is identical with Smith or Jones or Brown
+Frege (1918) made it clear that propositions are the contents of psychological entities and are not themselves psychological entities. Since Frege, many attempts have been made to say what propositions are. Those attempts have either been programmatic to the point of near-emptiness or demonstrably false or both.
 
-and, therefore, with
-
-(3) x has the property of being identical with Smith or Jones or Brown.
-
-Thus, S may be identified with the property of being identical with Smith or Jones or Brown; and membership in S may be identified with possession of that property.
-
-Sets are non-spatiotemporal entities. Given that sets are really properties, it follows that, given only that sets are non-spatiotemporal, it doesn't follow that anything non-spatiotemporal isn't a property.`
+But it is possible to identify structures that model the properties that we know, on both theoretical and commonsensical grounds, propositions to have. Given any proposition P, it is clear that there is some set of properties p1...pn that will be instantiated just in case P is true. Supposing that S is the set containing those properties, this suggests that S is P and that P's being true is S's members' being instantiated.`
     },
     {
       id: "section-7",
       title: "Section 7",
-      content: `Propositions are non-spatiotemporal entities. But they two are properties. The proposition JM is playing tennis at time t is true just in case certain properties are instantiated at certain times, and we may therefore identify that proposition with the set containing the relevant properties and identify that proposition's being true with the fact of all of that set's members' being instantiated. We'll work out the details in the next chapter. Since sets can, in the way just described, be identified with properties, it follows that propositions are properties.
+      content: `We found that, taking this approach, we could give non-metaphorical meanings to terms that, though liberally used, have thus far been used in a purely metaphorical way-terms like "constituent" and "synthesize." A "constituent" of a proposition, we found reason to believe, is a member of the set (or, more accurately, of some set, since there are many of the kind in question) of properties whose joint-instantiatedness is necessary and sufficient for that proposition's truth. As for the term "synthesize": since all components of propositions are properties, only properties can, in any relevant sense, be synthesized. And two properties p1 and p2 are "synthesized" into another component when a third property, p3, is identified each of whose instances is ipso facto an instance of both p1 and p2. (Or, to put it in a way that doesn't have any misleading chronological or psychological overtones: p3 is a synthesis of p1 and p2 just in case any instance of p3 is ipso facto an instance of each of p1 and p2.)
 
-Properties aren't mind-independent and neither (therefore) are propositions. But, of course, it's a popular belief, mainly among empiricists, that propositions, if existent, are human creations. Here is a reason, distinct from the one just given, to think otherwise.
+ENDNOTES
 
-There are infinitely many propositions. (Since there are infinitely many locations, there are, for any given particle x, infinitely propositions of the form x is in place y at time t.)We couldn't therefore have directly created every proposition there is. So, supposing that propositions are human creations, we must be only indirectly responsible for infinity many of them, and it must therefore be supposed that we created some finite stock of propositions that somehow brought about the rest. But in that case there are true propositions, which we'll refer to as "intermediary" propositions, that describe how the ones we directly created brought about the others. But since there are infinitely many propositions that we didn't create, there are infinitely many intermediary propositions: one for each proposition not directly created. (Suppose for argument's sake that we didn't directly create the proposition that dinosaurs wore tweed, and also suppose that p1...pn are the propositions that we directly created. In that case, there is a true intermediary proposition to the effect that p1...pn brought about the propositions that dinosaurs wear tweed, another intermediary proposition another to the effect that p1...pn brought about the proposition that either dinosaurs wore tweed or 1 + 1 = 2, and another to the effect that p1...pn brought about the proposition that it's possible that it's the case that either dinosaurs wore tweed or 1 + 1 = 2, and so on.) We didn't create each of these individually many intermediary propositions. (Supposing that we didn't directly create the propositions that dinosaurs wore tweed; we also didn't directly create any proposition having it as a proper part-e.g., the proposition that either dinosaurs wore tweed or 1 + 1 = 2.) We must therefore posit a second group of intermediary propositions that will mediate between the first group and the propositions that we directly created. But everything just said about the first group of intermediary propositions will hold of the second, and we'll be no further along. Thus, it cannot coherently be supposed that we directly create every proposition in existence. This might appear to leave open the possibility that some propositions, but not others, are human artifacts. But such a view would be arbitrary and implausible, like the view that some whole numbers are human creations while others are not. It would also be demonstrably false. We've seen that we don't directly or indirectly create the propositions describing how those that we do directly create, supposing that there are any, give rise to those we don't. Those that we don't directly create demonstrably entail those that we do. Suppose that we didn't create the proposition that dinosaurs wore tweed but that we did create the proposition that snow is white. In that case, we didn't create the proposition that dinosaurs wore tweed and snow is white. That proposition entails that snow is white, and thus requires its existence. Therefore the proposition that snow is white doesn't need us to create it, since its existence follows from one that we didn't create. Therefore, we couldn't have created the proposition that snow is white, since one can't create what already exists.`
+Name: Date: _
+
+Exercises
+
+1. Identify three views as to the nature of propositions other than the one advocated in this chapter. What are the merits and demerits of each?
+
+2. What is the theory of propositions put forth in this chapter? What are its merits and demerits?
+
+3. Why is it presumed (rightly, in the present author's opinion) that sentences must be isomorphic with the propositions they expression? Why might this presumption be denied?`
     }
   ]
 };
+
+export function getFullDocumentContent(): string {
+  return bookContent.sections.map(section => `${section.title}\n\n${section.content}`).join('\n\n');
+}
