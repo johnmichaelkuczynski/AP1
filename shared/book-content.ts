@@ -5,13 +5,11 @@ export const bookContent: BookContent = {
     {
       id: "section-1",
       title: "Section 1",
-      content: `<div id="section-1">1.0 Propositions as sets of properties, truth as instantiatedness of said properties
+      content: `Propositions as sets of properties, truth as instantiatedness of said properties
 
 By a "proposition," I mean what is meant by an utterance of a sentence. If I point at Smith and say "that man is a scoundrel," the meaning of my utterance is is a proposition.
 
-In this chapter, we'll provide answers to the questions "what are propositions?" and "what is it for propositions to be true?" Here's what we'll see. Propositions are sets of properties; and a proposition is true just in case the properties that are members of it are instantiated-so what it is for a proposition to be true is for the members of the set with which it is identical to be jointly instantiated. Roughly, truth is instantiatedness. Less roughly, truth is identical with the property of being a set (of a certain kind) all of whose members are instantiated. Aside from a few brief remarks, I will leave it open whether all sets of properties qualify as propositions (hence the parenthetical hedge in the last sentence). But a case will be made that only sets of properties are propositions.</div>
-
-<div id="section-1-1">2.0 The Argument</div>
+In this chapter, we'll provide answers to the questions "what are propositions?" and "what is it for propositions to be true?" Here's what we'll see. Propositions are sets of properties; and a proposition is true just in case the properties that are members of it are instantiated-so what it is for a proposition to be true is for the members of the set with which it is identical to be jointly instantiated. Roughly, truth is instantiatedness. Less roughly, truth is identical with the property of being a set (of a certain kind) all of whose members are instantiated. Aside from a few brief remarks, I will leave it open whether all sets of properties qualify as propositions (hence the parenthetical hedge in the last sentence). But a case will be made that only sets of properties are propositions.
 
 Consider the proposition:
 
@@ -51,7 +49,7 @@ What about C? That property is instantiated exactly if A and B are both instanti
 
 While none of this demonstrates definitively that 1 is identical with S or that 1's being true is identical with S's being instantiated, we have, I believe, found enough of a match between 1/1's being true and S/S's members' being instantiated to warrant looking into the idea that they might be one and the same.
 
-<div id="section-1-2">2.1 The unity of the proposition</div>
+2.1 The unity of the proposition
 
 How does 1 combine Tommy with the property of smoking? According to Frege, Tommy (or some concept thereof) saturates that property (or some concept thereof). (Henceforth, I'll omit the qualification "or some concept thereof.") But this doesn't help at all. For, as Davidson (1967) observed, the term "saturate" is just another label for the operation in question. So while the Fregean statement:
 
@@ -63,7 +61,7 @@ We are in a position to give the meaning of FR and to say what this mysterious "
 
 For any proposition X, to say that X is the result of Y's "saturating" Z (for some Y and Z) is to say that X is a set whose members are the property of being identical with X, and Z itself, and also the property of being identical with something that is identical with X and also has Z.
 
-<div id="section-1-3">2.2 More on the decomposition of propositions</div>
+2.2 More on the decomposition of propositions
 
 It is indisputable that 1 is true just in case C is instantiated. So why not just identify 1 with C, and 1's being true with C's being instantiated? Why go through the rigmarole that we went through? Why bother with A and B and, in general, any other properties other than C? Because if we identify 1 with C, and 1's being true with C's being instantiated, our theory won't accommodate the very reasonable presumption that 1 has discrete parts corresponding to Tommy and to the property of smoking.
 
@@ -72,7 +70,7 @@ Consider an instance of the property of being a smoking Tommy. Obviously that in
     {
       id: "section-2",
       title: "Section 2",
-      content: `<div id="section-2">The impression that C is part-less, or at least lacking in the right kind of parts, is reinforced when we look at what an instance of C is like. Such an instance is, to adapt Kenneth Taylor's (1998) apt expression, a dent or ripple in the quantum; it is a shift in the movement of mass-energy. Of course, that mass-energy is (by hypothesis) sufficient for the existence of Tommy and of smoking and, indeed, of a smoking Tommy. But you would have a devil of a time isolating some part of that distribution that corresponded to Tommy, then distinguishing that from some other part corresponding to smoking, and then finding a third that fused those two, otherwise discrete, entities into a discrete instance of a smoking Tommy.</div>
+      content: `<div id="section-2">The impression that C is part-less, or at least lacking in the right kind of parts, is reinforced when we look at what an instance of C is like. Such an instance is, to adapt Kenneth Taylor's (1998) apt expression, a dent or ripple in the quantum; it is a shift in the movement of mass-energy. Of course, that mass-energy is (by hypothesis) sufficient for the existence of Tommy and of smoking and, indeed, of a smoking Tommy. But you would have a devil of a time isolating some part of that distribution that corresponded to Tommy, then distinguishing that from some other part corresponding to smoking, and then finding a third that fused those two, otherwise discrete, entities into a discrete instance of a smoking Tommy. 
 
 By contrast, the proposition:
 
@@ -211,11 +209,11 @@ e. the property of being something that does something (or has some property)
 
 It is readily seen that, on our analysis, there is some x, such that x is Plato and such that 3 is true exactly if x snores, it being irrelevant what other properties x has. This is exactly what the direct-referentialist holds. At the same time, our analysis guarantees the existence of the proposition that Plato snores-after all, the property of being Plato exists, even though it is now uninstantiated. So our analysis of that Plato snores gives the direct-reference-theorist the truth conditions that she wants and that (given certain compelling arguments due to Kripke 1980 and Soames 2003, 2004) she probably deserves. At the same time, our analysis doesn't put the direct-reference-theorist in the awkward, logic-bending position of having to say that the proposition that Plato snores exists despite the failure of existence of entities on whose existence its own existence is constitutively dependent.
 
-<div id="section-2-1">3.0 Molecular propositions</div>
+3.0 Molecular propositions 
 
 (Because this section and the three that follow it are more technical than substantive, I suggest skipping straight to Section 4.0 on a first and probably a second reading.) Our analysis applies to molecular propositions no less than to atomic propositions. But making this transposition go through will involve a certain amount of sensitivity to details and technicalities. A certain amount of "engineering," as opposed to philosophy "proper," will be needed.
 
-<div id="section-2-1">3.1 Existence-claims</div>
+3.1 Existence-claims
 
 In keeping with tradition, I will treat generalizations as molecular propositions. So:
 
@@ -253,7 +251,7 @@ d. the property of a function each of whose instances has some property or other
 
 We know pre-theoretically that 4 and 5 have certain constituents in common (e.g., the property of being instantiated or, in any case, some property expressed by "something"). Our analysis of 4 and 5 validate everything we know, theoretically and pre-theoretically, about the decompositions and logical forms of the propositions.
 
-<div id="section-2-2">3.2 Negative non-quantified propositions</div>
+3.2 Negative non-quantified propositions
 
 Before considering "nothing snores," I want to consider a negative, but non-quantified, proposition:
 
@@ -270,7 +268,7 @@ Not-P is true just in case P is false. So "not" can be thought of as expressing 
     {
       id: "section-4",
       title: "Section 4",
-      content: `<div id="section-3">For the reason given a moment ago, we don't want to say that that Timmy is smoking is a constituent of 6, and will instead say that the property of being identical with that proposition is such a property. We will also say that the property of being a false proposition is such a constituent. Then we synthesize those two components into the property of being the false proposition that Tommy is smoking. That property, it will be noticed, is instantiated exactly if the proposition that Tommy is smoking is false. So, according to our analysis, the constituents of 6 are:</div>
+      content: `<div id="section-3">For the reason given a moment ago, we don't want to say that that Timmy is smoking is a constituent of 6, and will instead say that the property of being identical with that proposition is such a property. We will also say that the property of being a false proposition is such a constituent. Then we synthesize those two components into the property of being the false proposition that Tommy is smoking. That property, it will be noticed, is instantiated exactly if the proposition that Tommy is smoking is false. So, according to our analysis, the constituents of 6 are:
 
 a. the property of being a false proposition
 
@@ -346,7 +344,7 @@ Of course, if c is instantiated, then so are b and c. And if c is instantiated, 
 
 We've thus made it clear (i) what it is for something to be a "constituent" of a proposition, (ii) what it is for an argument to "saturate" a function, (iii) more generally what it is for two propositional constituents to "synthesize" into a third constituent, (iv) what it is to be a proposition, and (v) what it is for a proposition to be true. And our analysis is to a non-trivial degree (though not completely) consistent with what pretheoretic intuition and common sense have to tell us about propositions.
 
-<div id="section-4">4.0 The Russell-Kaplan-Salmon analysis of propositions</div>
+4.0 The Russell-Kaplan-Salmon analysis of propositions 
 
 According to Russell (1903), Salmon (1986), Kaplan (1989), R. Moore (1995), J. Perry (1996), J. King (1996, 1997), to name but a few, a proposition is some kind of "structure" consisting of "objects and properties." So, according to this view, the proposition expressed by (tokens of) "Socrates is bald" is some kind of structure consisting of Socrates-the man himself, not some property that he has or some concept that he satisfies-and the property of baldness. It is usually said that the structure in question is an ordered pair. At least part of the reason for is that different propositions seem capable of having the same parts (cf. Brutus killed Caesar and Caesar killed Brutus). And unless the sets with which propositions are identified have some kind of ordinal structure, distinct propositions (e.g., the two mentioned in the last parenthesis) will collapse into one another. Thus Socrates is bald is identified, not with (Socrates, baldness), but instead with or with the >, or some such.
 
@@ -365,7 +363,7 @@ The ordered pair isn't true or false. Neither is the ordered pair >. Given that 
 
 Though it is now false, the proposition Socrates is alive obviously exists. What if, unbeknownst to you, your friend Joey died some time during the last five minutes? Surely you wouldn't want to say that the proposition Joey loves to read suddenly ceased to exist. Apart from an acceptance of a certain version of direct-reference theory, there is no reason to accept that view.
 
-Some authors (e.g., Salmon (2005)), do say that Joey loves to read does cease to exist when Joey dies (or that it continues to exist, but only in some curious form-that it exists, but only as a non-existent entity, or some such). The reasoning underlying this extraordinary view seems to be as follows. There is some x-namely, Joey-such that "Joey loves to read" is true exactly if x loves to read. It follows, it is said, that the proposition meant by that sentence-namely, Joey loves to read-must have Joey as a constituent. And from this, it is said, it follows that Joey loves to read ceases to exist when Joey does.
+Some authors (e.g., Salmon (2005)), do say that Joey loves to read does cease to exist when Joey dies (or that it continues to exist, but only in some curious form-that it exists, but only as a non-existent entity, or some such). The reasoning underlying this extraordinary view seems to be as follows. There is some x (namely, Joey) such that "Joey loves to read" is true exactly if x loves to read. It follows, it is said, that the proposition meant by that sentence-namely, Joey loves to read-must have Joey as a constituent. And from this, it is said, it follows that Joey loves to read ceases to exist when Joey does.
 
 This reasoning is spurious. If only for argument's sake, let us suppose that, for some x, such that x is Joey, "Joey loves to read" is true iff x loves to read. It doesn't follow that Joey loves to read ceases to exist when Joey does. For, if anything like the view I am advocating is right, it could be that it is not Joey per se, but the property of being identical with him, that is a constituent of that proposition. Our view is consistent with the idea that "Joey" rigidly designates Joey-that there is some x such that x is Joey such that "Joey loves to read" is true just in case x loves to read, it being irrelevant what properties are had by other things. But, according to our view, it isn't Joey per se, but some property that is a constituent of Joey loves to read. That property, which is the property of being identical with Joey, is one that nothing other than Joey could possibly instantiate. (It isn't like the concept bifocal inventor, which could be instantiated by something other than the thing which is its actual instance.) According to our analysis, the proposition that Joey loves to read is true only if that property is instantiated. Thus, there is indeed some x, namely Joey, such that each of Joey loves to read and "Joey loves to read" is true iff x loves to read. But Joey's existence is a pre-requisite for the truth, not the existence,
 
@@ -388,9 +386,7 @@ For a while, it was widely held (by e.g., Clarence Lewis (1946) and Rudolph Carn
 
 6.0 The possible worlds approach
 
-We now turn to what is nowadays probably the most popular analysis of propositions and, indeed, of modality: the possible worlds analysis. According to possible worlds semantics (PWS), a proposition is necessary (possible) if true in all (some) worlds, and a proposition is a function that assigns truths-values to worlds or, alternatively, is a set of worlds (viz. the set of worlds where it is true). So the proposition
-
-grass is green is a function that assigns truth to all the world where grass is green, falsity to worlds where grass is not green, and either assigns falsity to grass-free worlds or assigns them no truth-value at all.
+We now turn to what is nowadays probably the most popular analysis of propositions and, indeed, of modality: the possible worlds analysis. According to possible worlds semantics (PWS), a proposition is necessary (possible) if true in all (some) worlds, and a proposition is a function that assigns truths-values to worlds or, alternatively, is a set of worlds (viz. the set of worlds where it is true). So the proposition grass is green is a function that assigns truth to all the world where grass is green, falsity to worlds where grass is not green, and either assigns falsity to grass-free worlds or assigns them no truth-value at all.
 
 In this context, the first question to ask is: what is meant by the term "world"? Oftentimes, advocates of PWS say that "worlds," as they are using the term, are propositions (or sets of propositions). In that case, as David Lewis (1986) was quick to point out, the PWS slogan that "a proposition is a set of worlds" becomes "a proposition is a set of propositions," which is not only false but viciously regressive, the same thing mutatis mutandis holding of the statement "a proposition is a function that assigns truth-values to worlds."
 
@@ -408,9 +404,7 @@ The class of worlds where 1 + 1 = 2 is identical with the class of worlds triang
 
 There are two ways of thinking of what functions are. A function can be thought of as a set of ordered pairs. So, from that viewpoint, the function F(x) = x + 1 just is the set of pairs: , ....And from that viewpoint, F(x) = x + 1 is identical with the function F(x) = x + (90 - 89). This is the extensional view of functions: functions just are the pairs they generate-how they generate them is irrelevant. But the extensionalist view of functions isn't the only one, since there's also the intensionalist view. The intensionalist says that functions are individuated by how they generate the pairs they generate. So, for the intensionalist, for functions to be identical, it is necessary but not sufficient that they generate the same ordered pairs. To avoid falsely identifying distinct, analytically equivalent propositions, PWS must take an intensionalist view of functions. So propositions are functions, and those functions are individuated by their intensions, not their extensions.
 
-There are two problems here. First, this view still demands that there be other worlds. If those worlds are propositions, then we're no further along. If those worlds are concrete, then we're stuck with some useless metaphysical lumber. But leaving those problems aside, the solution just proposed collapses on itself. Propositions are intensions (though not all intensions are propositions-e.g., the propositional function x is a human being is not a proposition, even though it is an intension). This by itself is a problem for PWS since much of its raison d'être is that it replaces intensions, which for various reasons are seen as inimical to scientific thought, with extensions, which are seen as methodologically unimpeachable. So in taking an intensionalist view of
-
-functions, PWS is undermining itself. For, in taking such a view, PWS is letting properties back in-properties are no longer to be identified with sets of their instances. But, by parity of reasoning, propositions needn't be identified with sets of their instances (i.e., with sets of worlds where they hold). So PWS cannot, without arbitrariness, take an intensionalist view of functions; but it cannot, without failing to distinguish between obviously distinct propositions, take an extensionalist view of them either.
+There are two problems here. First, this view still demands that there be other worlds. If those worlds are propositions, then we're no further along. If those worlds are concrete, then we're stuck with some useless metaphysical lumber. But leaving those problems aside, the solution just proposed collapses on itself. Propositions are intensions (though not all intensions are propositions-e.g., the propositional function x is a human being is not a proposition, even though it is an intension). This by itself is a problem for PWS since much of its raison d'être is that it replaces intensions, which for various reasons are seen as inimical to scientific thought, with extensions, which are seen as methodologically unimpeachable. So in taking an intensionalist view of functions, PWS is undermining itself. For, in taking such a view, PWS is letting properties back in-properties are no longer to be identified with sets of their instances. But, by parity of reasoning, propositions needn't be identified with sets of their instances (i.e., with sets of worlds where they hold). So PWS cannot, without arbitrariness, take an intensionalist view of functions; but it cannot, without failing to distinguish between obviously distinct propositions, take an extensionalist view of them either.
 
 6.2.1 A similar problem
 
@@ -425,19 +419,7 @@ But it is possible to identify structures that model the properties that we know
     {
       id: "section-7",
       title: "Section 7",
-      content: `We found that, taking this approach, we could give non-metaphorical meanings to terms that, though liberally used, have thus far been used in a purely metaphorical way-terms like "constituent" and "synthesize." A "constituent" of a proposition, we found reason to believe, is a member of the set (or, more accurately, of some set, since there are many of the kind in question) of properties whose joint-instantiatedness is necessary and sufficient for that proposition's truth. As for the term "synthesize": since all components of propositions are properties, only properties can, in any relevant sense, be synthesized. And two properties p1 and p2 are "synthesized" into another component when a third property, p3, is identified each of whose instances is ipso facto an instance of both p1 and p2. (Or, to put it in a way that doesn't have any misleading chronological or psychological overtones: p3 is a synthesis of p1 and p2 just in case any instance of p3 is ipso facto an instance of each of p1 and p2.)
-
-ENDNOTES
-
-Name: Date: _
-
-Exercises
-
-1. Identify three views as to the nature of propositions other than the one advocated in this chapter. What are the merits and demerits of each?
-
-2. What is the theory of propositions put forth in this chapter? What are its merits and demerits?
-
-3. Why is it presumed (rightly, in the present author's opinion) that sentences must be isomorphic with the propositions they expression? Why might this presumption be denied?`
+      content: `We found that, taking this approach, we could give non-metaphorical meanings to terms that, though liberally used, have thus far been used in a purely metaphorical way-terms like "constituent" and "synthesize." A "constituent" of a proposition, we found reason to believe, is a member of the set (or, more accurately, of some set, since there are many of the kind in question) of properties whose joint-instantiatedness is necessary and sufficient for that proposition's truth. As for the term "synthesize": since all components of propositions are properties, only properties can, in any relevant sense, be synthesized. And two properties p1 and p2 are "synthesized" into another component when a third property, p3, is identified each of whose instances is ipso facto an instance of both p1 and p2. (Or, to put it in a way that doesn't have any misleading chronological or psychological overtones: p3 is a synthesis of p1 and p2 just in case any instance of p3 is ipso facto an instance of each of p1 and p2.)`
     }
   ]
 };
