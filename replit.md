@@ -97,8 +97,14 @@ An advanced philosophical learning platform leveraging cutting-edge AI technolog
 
 ### Environment Variables
 - `DATABASE_URL`: PostgreSQL connection string (required)
-- `OPENAI_API_KEY`: OpenAI API access
-- `ANTHROPIC_API_KEY`: Anthropic Claude API access
+- `OPENAI_API_KEY`: OpenAI API access for GPT models and TTS
+- `ANTHROPIC_API_KEY`: Anthropic Claude API access  
+- `PERPLEXITY_API_KEY`: Perplexity web-connected AI responses
+- `DEEPSEEK_API_KEY`: DeepSeek AI model access
+- `AZURE_SPEECH_KEY`: Microsoft Azure Speech Services
+- `AZURE_SPEECH_ENDPOINT`: Azure Speech service endpoint URL
+- `AZURE_SPEECH_REGION`: Azure Speech service region
+- `GOOGLE_SPEECH_API_KEY`: Google Cloud Speech-to-Text and Text-to-Speech
 - `SENDGRID_API_KEY`: Email service configuration
 
 ### Production Configuration
@@ -261,7 +267,7 @@ Preferred communication style: Simple, everyday language.
   - Content now covers fundamental logical concepts: inference, deduction, induction, entailment, validity, soundness
   - Structured comprehensive logical education: formal/informal logic, model theory, truth functions, set theory
   - Updated AI context to handle logical reasoning, symbolic notation, and philosophical foundations of logic
-  - ALL API KEYS ACTIVATED: OpenAI, Anthropic, Perplexity, and DeepSeek models fully operational
+  - ALL API KEYS ACTIVATED: OpenAI ✅, Anthropic ✅, Perplexity ✅, DeepSeek ✅, Azure Speech ✅, Google Speech ✅ - comprehensive AI and speech services fully operational
   - All existing functionality preserved: chat, rewrite, voice, text selection, math mode, passage discussion
   - Zero content modification - pure passthrough of uploaded PDF maintains academic integrity
   - Application now serves as comprehensive symbolic logic learning platform with AI-powered analysis

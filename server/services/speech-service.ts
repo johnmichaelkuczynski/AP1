@@ -1,5 +1,8 @@
 import { Readable } from 'stream';
 
+import { transcribeWithAzureSpeech } from './azure-speech-service';
+import { transcribeWithGoogleSpeech } from './google-speech-service';
+
 interface SpeechToTextResult {
   text: string;
   confidence?: number;
@@ -60,7 +63,7 @@ export async function transcribeWithAssemblyAI(audioBuffer: Buffer): Promise<Spe
     };
   } catch (error) {
     console.error('AssemblyAI transcription error:', error);
-    throw new Error(`Speech transcription failed: ${error.message}`);
+    throw new Error(`Speech transcription failed: ${error instanceof Error ? error.message : String(error)}`);
   }
 }
 
@@ -128,24 +131,34 @@ export async function transcribeWithGladia(audioBuffer: Buffer): Promise<SpeechT
     };
   } catch (error) {
     console.error('Gladia transcription error:', error);
-    throw new Error(`Speech transcription failed: ${error.message}`);
+    throw new Error(`Speech transcription failed: ${error instanceof Error ? error.message : String(error)}`);
   }
 }
 
-// Main transcription function with fallback
+// Main transcription function with multiple service fallbacks
 export async function transcribeAudio(audioBuffer: Buffer): Promise<SpeechToTextResult> {
-  try {
-    // Try AssemblyAI first
-    return await transcribeWithAssemblyAI(audioBuffer);
-  } catch (error) {
-    console.log('AssemblyAI failed, trying Gladia fallback:', error.message);
-    
+  // Define priority order of speech services
+  const services = [
+    { name: 'Azure Speech', fn: () => transcribeWithAzureSpeech(audioBuffer) },
+    { name: 'Google Speech', fn: () => transcribeWithGoogleSpeech(audioBuffer) },
+    { name: 'AssemblyAI', fn: () => transcribeWithAssemblyAI(audioBuffer) },
+    { name: 'Gladia', fn: () => transcribeWithGladia(audioBuffer) }
+  ];
+
+  let lastError: Error | null = null;
+
+  for (const service of services) {
     try {
-      // Fall back to Gladia
-      return await transcribeWithGladia(audioBuffer);
-    } catch (gladiaError) {
-      console.error('Both speech services failed:', gladiaError.message);
-      throw new Error('Speech recognition unavailable');
+      console.log(`Attempting transcription with ${service.name}`);
+      const result = await service.fn();
+      console.log(`${service.name} transcription successful`);
+      return result;
+    } catch (error) {
+      lastError = error as Error;
+      console.log(`${service.name} failed, trying next service:`, error instanceof Error ? error.message : String(error));
     }
   }
+
+  console.error('All speech services failed:', lastError?.message);
+  throw new Error('Speech recognition unavailable - all services failed');
 }

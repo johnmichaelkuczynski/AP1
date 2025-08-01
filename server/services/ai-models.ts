@@ -409,6 +409,8 @@ async function generatePerplexityResponse(prompt: string, systemPrompt: string):
   return data.choices[0].message.content || "I apologize, but I couldn't generate a response.";
 }
 
+
+
 export async function generateQuiz(model: AIModel, sourceText: string, instructions: string, includeAnswerKey: boolean = false): Promise<{ testContent: string; answerKey?: string }> {
   const paperContext = getPaperContext();
   
@@ -725,7 +727,7 @@ async function generateDeepSeekResponse(prompt: string, systemPrompt: string): P
   const timeoutId = setTimeout(() => controller.abort(), 10000); // Reduced to 10 second timeout for faster response
   
   try {
-    const response = await fetch("https://api.deepseek.com/v1/chat/completions", {
+    const response = await fetch("https://api.deepseek.com/chat/completions", {
       method: "POST",
       headers: {
         "Authorization": `Bearer ${process.env.DEEPSEEK_API_KEY || process.env.DEEPSEEK_API_KEY_ENV_VAR || ""}`,
@@ -747,7 +749,7 @@ async function generateDeepSeekResponse(prompt: string, systemPrompt: string): P
     clearTimeout(timeoutId);
 
     if (!response.ok) {
-      throw new Error(`AI1 API error: ${response.status} ${response.statusText}`);
+      throw new Error(`DeepSeek API error: ${response.status} ${response.statusText}`);
     }
 
     const data = await response.json();
