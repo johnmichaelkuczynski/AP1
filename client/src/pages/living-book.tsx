@@ -24,7 +24,7 @@ import PaymentModal from "@/components/payment-modal";
 
 
 import { initializeMathRenderer } from "@/lib/math-renderer";
-import { bookContent, getFullDocumentContent } from "@shared/book-content";
+import { bookContent } from "@shared/book-content";
 import { useAuth } from "@/hooks/use-auth";
 import { useToast } from "@/hooks/use-toast";
 import type { AIModel } from "@shared/schema";
@@ -425,7 +425,7 @@ export default function LivingBook() {
               <BookOpen className="text-primary text-base sm:text-lg" />
               <div className="flex flex-col">
                 <h1 className="font-inter font-semibold text-sm sm:text-base text-foreground">
-                  What Are Propositions and What Is Truth?
+                  {bookContent.title}
                 </h1>
                 <a 
                   href="mailto:contact@zhisystems.ai"
@@ -456,7 +456,7 @@ export default function LivingBook() {
                 variant="outline"
                 size="sm"
                 onClick={() => {
-                  const fullText = getFullDocumentContent();
+                  const fullText = getFullDocumentText();
                   handleCreateStudyGuideFromSelection(fullText);
                 }}
                 className="flex items-center space-x-1 sm:space-x-2 text-blue-600 border-blue-200 hover:bg-blue-50"
@@ -577,7 +577,7 @@ export default function LivingBook() {
         selectedModel={selectedModel}
         mode={rewriteMode}
         selectedText={selectedTextForRewrite}
-        fullDocumentText={getFullDocumentContent()}
+        fullDocumentText={getFullDocumentText()}
       />
 
       {/* Passage Discussion Modal */}

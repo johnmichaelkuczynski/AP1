@@ -1,27 +1,36 @@
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { bookContent as paperContent } from "@shared/book-content";
 
-// Create a table of contents based on the philosophical content with major sections
+// Create a table of contents based on the actual content structure of "What Are Propositions and What Is Truth?"
 const createTableOfContents = () => {
   const tableOfContents: Array<{ id: string; title: string; level: number }> = [
-    // Based on the actual content sections from the new book about propositions and truth
-    { id: "section-1", title: "1.0 Propositions as sets of properties", level: 0 },
-    { id: "section-1-1", title: "1.1 The Argument", level: 1 },
-    { id: "section-1-2", title: "1.2 The unity of the proposition", level: 1 },
-    { id: "section-1-3", title: "1.3 More on the decomposition of propositions", level: 1 },
-    { id: "section-1-4", title: "1.4 Another desideratum satisfied", level: 1 },
+    // Main chapter and sections based on the actual content
+    { id: "intro", title: "Chapter 3: What Are Propositions and What Is Truth?", level: 0 },
     
-    { id: "section-2", title: "2.0 Molecular propositions", level: 0 },
-    { id: "section-2-1", title: "2.1 Existence-claims", level: 1 },
-    { id: "section-2-2", title: "2.2 Negative non-quantified propositions", level: 1 },
+    // Section 1: Core theory
+    { id: "section-37", title: "1.0 Propositions as sets of properties", level: 1 },
+    { id: "section-37-1", title: "1.1 The Argument", level: 2 },
+    { id: "section-38", title: "1.2 The unity of the proposition", level: 2 },
+    { id: "section-38-1", title: "1.3 More on the decomposition of propositions", level: 2 },
+    { id: "section-38-2", title: "1.4 Another desideratum satisfied", level: 2 },
     
-    { id: "section-3", title: "3.0 Direct reference and non-existent objects", level: 0 },
-    { id: "section-3-1", title: "3.1 Properties and existence", level: 1 },
-    { id: "section-3-2", title: "3.2 Truth conditions and direct reference", level: 1 },
+    // Section 2: Complex propositions
+    { id: "section-39", title: "2.0 Molecular propositions", level: 1 },
+    { id: "section-39-1", title: "2.1 Existence-claims", level: 2 },
+    { id: "section-40", title: "2.2 Negative non-quantified propositions", level: 2 },
     
-    { id: "section-4", title: "4.0 Further analysis of molecular propositions", level: 0 },
-    { id: "section-4-1", title: "4.1 Negation and false propositions", level: 1 },
-    { id: "section-4-2", title: "4.2 Properties of propositions", level: 1 }
+    // Section 3: Reference and existence
+    { id: "section-39-2", title: "3.0 Direct reference and non-existent objects", level: 1 },
+    
+    // Section 4: Advanced analysis
+    { id: "section-40-1", title: "4.0 Quantified propositions revisited", level: 1 },
+    { id: "section-40-2", title: "4.1 Non-quantified molecular propositions", level: 2 },
+    
+    // Section 5: Alternative theories
+    { id: "section-41", title: "5.0 The Russell-Kaplan-Salmon analysis", level: 1 },
+    { id: "section-41-1", title: "5.1 Problems with this view", level: 2 },
+    { id: "section-42", title: "5.2 Propositions as sets of consequences", level: 2 },
+    { id: "section-42-1", title: "5.3 The possible worlds approach", level: 2 }
   ];
   
   return tableOfContents;
@@ -42,7 +51,7 @@ export default function NavigationSidebar() {
     // If not found by exact ID, try to find the section by searching for its content
     if (!element) {
       // Find the corresponding section in the book content
-      const section = paperContent.sections.find(s => s.id === id);
+      const section = paperContent.sections.find((s: any) => s.id === id);
       if (section) {
         console.log(`Searching for section: ${section.title}`);
         
