@@ -24,25 +24,25 @@ const createTableOfContents = () => {
     
     // PART 4 - Knowledge and Reality (placeholder for now)
     { id: "part-4", title: "PART 4: Knowledge and Reality", level: 0 },
-    { id: "section-105", title: "Chapter 10: Knowledge", level: 1 },
+    { id: "section-81", title: "Chapter 10: Knowledge", level: 1 },
     { id: "section-115", title: "Chapter 11: Cartesian Skepticism and the Birth of Epistemology", level: 1 },
     { id: "section-125", title: "Chapter 12: Skepticism and the Justification of Inductive Inference", level: 1 },
-    { id: "section-135", title: "Chapter 13: Empiricism and Its Limits", level: 1 },
+    { id: "section-114", title: "Chapter 13: Empiricism and Its Limits", level: 1 },
     { id: "section-145", title: "Chapter 14: Determinism, Randomness, and Unpredictability", level: 1 },
     { id: "section-155", title: "Chapter 15: The Compatibilist Conception of Freedom", level: 1 },
     { id: "section-165", title: "Chapter 16: Personal and Objectual Identity", level: 1 },
     { id: "section-175", title: "Chapter 17: Causality", level: 1 },
-    { id: "section-185", title: "Chapter 18: Modality and Non-Existence", level: 1 },
+    { id: "section-188", title: "Chapter 18: Modality and Non-Existence", level: 1 },
     
     // PART 5 - Ethics and Religion
     { id: "part-5", title: "PART 5: Ethics and Religion", level: 0 },
     { id: "section-195", title: "Chapter 19: Ethics", level: 1 },
-    { id: "section-205", title: "Chapter 20: Emotivism", level: 1 },
+    { id: "section-189", title: "Chapter 20: Emotivism", level: 1 },
     { id: "section-215", title: "Chapter 21: Moral Conventionalism and Moral Nihilism", level: 1 },
     { id: "section-225", title: "Chapter 22: Self-Interest and Morality", level: 1 },
     { id: "section-235", title: "Chapter 23: Kant's Ethics", level: 1 },
     { id: "section-245", title: "Chapter 24: Metaethics", level: 1 },
-    { id: "section-255", title: "Chapter 25: Religion", level: 1 },
+    { id: "section-214", title: "Chapter 25: Religion", level: 1 },
     { id: "section-265", title: "Chapter 26: Existentialism", level: 1 },
     { id: "section-270", title: "Chapter 27: Law and Morality", level: 1 },
     

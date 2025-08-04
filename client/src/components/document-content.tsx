@@ -205,10 +205,10 @@ export default function DocumentContent({
             // Map chapter numbers to navigation section IDs
             const chapterIdMap: Record<number, string> = {
               1: 'section-1', 2: 'section-30', 3: 'section-37', 4: 'section-44', 5: 'section-55',
-              6: 'section-65', 7: 'section-75', 8: 'section-85', 9: 'section-95', 10: 'section-105',
-              11: 'section-115', 12: 'section-125', 13: 'section-135', 14: 'section-145', 15: 'section-155',
-              16: 'section-165', 17: 'section-175', 18: 'section-185', 19: 'section-195', 20: 'section-205',
-              21: 'section-215', 22: 'section-225', 23: 'section-235', 24: 'section-245', 25: 'section-255',
+              6: 'section-65', 7: 'section-75', 8: 'section-85', 9: 'section-95', 10: 'section-81',
+              11: 'section-115', 12: 'section-125', 13: 'section-114', 14: 'section-145', 15: 'section-155',
+              16: 'section-165', 17: 'section-175', 18: 'section-188', 19: 'section-195', 20: 'section-189',
+              21: 'section-215', 22: 'section-225', 23: 'section-235', 24: 'section-245', 25: 'section-214',
               26: 'section-265', 27: 'section-270'
             };
             
