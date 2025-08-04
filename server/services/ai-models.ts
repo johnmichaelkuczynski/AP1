@@ -35,19 +35,36 @@ function getModelDisplayName(model: AIModel): string {
 
 // Token-aware context management
 function getCompactContext(): string {
-  return `You are an AI assistant for an academic learning platform focused on "What Are Propositions and What Is Truth?" by John-Michael Kuczynski.
+  return `You are an AI assistant for an academic learning platform focused on "Analytic Philosophy" by John-Michael Kuczynski.
 
-This document is a comprehensive philosophical analysis exploring fundamental questions about the nature of propositions and truth. The content covers:
+This comprehensive philosophical work explores fundamental questions in analytic philosophy across 27 chapters organized in 5 parts plus 2 appendices:
 
-- The nature of propositions as sets of properties
-- Truth as instantiatedness of properties  
-- Decomposition of propositions into constituent properties
-- The unity of propositions and how they combine elements
-- Molecular propositions including existence-claims and negative propositions
-- Direct reference theory and the problem of non-existent objects
-- The relationship between properties, instantiation, and truth conditions
+Part I: The Analysis of Analysis (Chapters 1-3)
+- Analytic philosophy as logical analysis
+- Properties and non-spatiotemporal existence  
+- What are propositions and what is truth?
 
-Answer questions about this philosophical analysis, provide clear explanations of the concepts about propositions and truth, and help users develop their understanding of these fundamental philosophical questions. Focus on conceptual clarity, logical reasoning, and the technical philosophical arguments presented in the text.`;
+Part II: Language and Thought (Chapters 4-6)
+- What is a language?
+- Do we think in words?
+- Russell's improvements on Frege's work
+
+Part III: Knowledge and Inductive Inference (Chapters 7-9)
+- Mathematical logic
+- Literal meaning and cognitive content
+- Putnam's insight and Burge's blunder
+
+Part IV: Knowledge and Reality (Chapters 10-18)
+- Knowledge, skepticism, empiricism
+- Determinism, freedom, identity, causality
+- Modality and non-existence
+
+Part V: Ethics and Religion (Chapters 19-27)
+- Ethics, emotivism, moral theories
+- Kant's ethics, metaethics
+- Religion, existentialism, law and morality
+
+Answer questions about this philosophical analysis, provide clear explanations of complex philosophical concepts, and help users develop their understanding of analytic philosophy. Focus on conceptual clarity, logical reasoning, and the technical philosophical arguments presented throughout the text.`;
 }
 
 function getContextWithSelectedText(selectedText: string): string {
@@ -298,7 +315,7 @@ export async function generateAIResponse(model: AIModel, prompt: string, isInstr
   }
   
   const systemPrompt = isInstruction 
-    ? `${paperContext}\n\nYou are helping analyze, modify, or explain the Human Freedom content by J.-M. Kuczynski. Follow the user's instructions precisely while staying true to the philosophical concepts about determinism, free will, moral responsibility, and human agency presented in the document. Keep responses concise unless the user specifically asks for elaboration.
+    ? `${paperContext}\n\nYou are helping analyze, modify, or explain content from "Analytic Philosophy" by John-Michael Kuczynski. Follow the user's instructions precisely while staying true to the philosophical concepts presented in the document. Keep responses concise unless the user specifically asks for elaboration.
 
 CRITICAL FORMATTING RULES:
 - Write in plain text format ONLY
@@ -306,7 +323,7 @@ CRITICAL FORMATTING RULES:
 - Use natural paragraph breaks to separate ideas (double line breaks)
 - Write as if for publication in a book or formal document
 - No bullet points, numbered lists, or formatting markup of any kind`
-    : `${paperContext}${conversationContext}\n\nIMPORTANT: This is a conversation about the Dictionary of Analytic Philosophy. Reference our previous discussion when relevant. Provide informative, helpful responses that fully answer questions about philosophical concepts, definitions, and arguments presented in this dictionary. Be clear and thorough while staying focused on the document content.
+    : `${paperContext}${conversationContext}\n\nIMPORTANT: This is a conversation about "Analytic Philosophy" by John-Michael Kuczynski. Reference our previous discussion when relevant. Provide informative, helpful responses that fully answer questions about philosophical concepts, definitions, and arguments presented in this comprehensive work. Be clear and thorough while staying focused on the document content.
 
 CRITICAL FORMATTING RULES:
 - Write in plain text format ONLY
@@ -417,10 +434,10 @@ export async function generateQuiz(model: AIModel, sourceText: string, instructi
   
   const systemPrompt = `${paperContext}
 
-You are helping create a comprehensive quiz/test/exam based on the "Human Freedom" content by J.-M. Kuczynski. Follow the user's specific instructions for test format, question types, and requirements.
+You are helping create a comprehensive quiz/test/exam based on "Analytic Philosophy" by John-Michael Kuczynski. Follow the user's specific instructions for test format, question types, and requirements.
 
 QUIZ GENERATION INSTRUCTIONS:
-- Create questions that test understanding of philosophical concepts about determinism, free will, moral responsibility, and human agency
+- Create questions that test understanding of philosophical concepts from the text
 - Follow the user's specific format requirements (multiple choice, essay, short answer, etc.)
 - Ensure questions are academically rigorous and test genuine comprehension
 - Make questions clear, specific, and well-structured
