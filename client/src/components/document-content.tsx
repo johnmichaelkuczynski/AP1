@@ -230,7 +230,7 @@ export default function DocumentContent({
             
             partId = partIdMap[partNum] || `part-${partNum.toLowerCase()}`;
             
-            return `<h1 id="${partId}" class="text-4xl font-bold mb-8 mt-16 text-slate-900 dark:text-slate-100 text-center">${paragraph.trim()}</h1>`;
+            return `<h1 id="${partId}" class="text-6xl font-black mb-12 mt-20 text-slate-900 dark:text-slate-100 text-center uppercase tracking-wider border-y-4 border-slate-300 dark:border-slate-600 py-8 bg-gradient-to-r from-slate-50 to-slate-100 dark:from-slate-800 dark:to-slate-900">${paragraph.trim()}</h1>`;
           }
           
           // Check if this is a numbered section heading
@@ -246,6 +246,11 @@ export default function DocumentContent({
             }
             
             return `<h2 id="${headingId}" class="text-xl font-semibold mb-4 mt-8 text-slate-900 dark:text-slate-100">${text}</h2>`;
+          }
+          
+          // Check if this is a part subtitle (like "The Analysis of Analysis")
+          if (paragraph.match(/^The [A-Z]/) || paragraph.match(/^Ethics and Religion$/) || paragraph.match(/^Language and Thought$/) || paragraph.match(/^Knowledge and/) || paragraph.match(/^The Analysis of Analysis$/)) {
+            return `<h2 class="text-4xl font-bold mb-8 mt-4 text-slate-700 dark:text-slate-300 text-center italic">${paragraph.trim()}</h2>`;
           }
           
           // Check if this is a subheading (shorter titles)

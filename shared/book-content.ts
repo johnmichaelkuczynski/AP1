@@ -4117,6 +4117,10 @@ Identify five different syntactically ambiguous sentences, and say how each is a
 
 Explain why Frege distinguishes between the "sense" of an expression and its "referent." Illustrate Frege's theory with your own examples, not his.
 
+Part III
+
+Knowledge and Inductive Inference
+
 Chapter 7
 
 Some Remarks on Logicism and on Frege's Formalization of Logic
@@ -5096,9 +5100,9 @@ What are some counterintuitive consequences of Burge's theory? How does Burge de
 
 What is Fodor's litmus test for determining whether two objects x and y are identical in respect of their causal properties? What are the merits of Fodor's view? Does it make sense to deny Fodor's view? On what grounds does Burge deny Fodor's view? In your judgment, whose position is the more defensible one, Fodor's or Burge's?
 
-Part III
+Part IV
 
-Knowledge and Inductive Inference
+Knowledge and Reality
 
 Chapter 10 Knowledge
 
