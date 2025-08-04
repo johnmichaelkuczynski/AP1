@@ -16,16 +16,16 @@ const createTableOfContents = () => {
     { id: "section-55", title: "Chapter 5: Do We Think in Words?", level: 1 },
     { id: "section-65", title: "Chapter 6: Russell's Improvements on Frege's Work", level: 1 },
     
-    // PART 3 - Philosophy and Logic (placeholder for now)
-    { id: "part-3", title: "PART 3: Philosophy and Logic", level: 0 },
+    // PART 3 - Knowledge and Inductive Inference
+    { id: "part-3", title: "PART 3: Knowledge and Inductive Inference", level: 0 },
     { id: "section-75", title: "Chapter 7: Mathematical Logic", level: 1 },
-    { id: "section-85", title: "Chapter 8: Existence and Non-Existence", level: 1 },
-    { id: "section-95", title: "Chapter 9: Reference and Meaning", level: 1 },
+    { id: "section-85", title: "Chapter 8: Literal Meaning and Cognitive Content", level: 1 },
+    { id: "section-95", title: "Chapter 9: Putnam's Insight and Burge's Blunder", level: 1 },
     
     // PART 4 - Knowledge and Reality (placeholder for now)
     { id: "part-4", title: "PART 4: Knowledge and Reality", level: 0 },
     { id: "section-105", title: "Chapter 10: Knowledge", level: 1 },
-    { id: "section-115", title: "Chapter 11: Mind and Body", level: 1 },
+    { id: "section-115", title: "Chapter 11: Cartesian Skepticism and the Birth of Epistemology", level: 1 },
     { id: "section-125", title: "Chapter 12: Perception and Reality", level: 1 },
     { id: "section-135", title: "Chapter 13: Empiricism and Its Limits", level: 1 },
     { id: "section-145", title: "Chapter 14: Causation", level: 1 },
