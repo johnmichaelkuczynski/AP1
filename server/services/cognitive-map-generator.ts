@@ -6,47 +6,42 @@ export async function generateCognitiveMap(
   instructions: string,
   model: AIModel
 ): Promise<{ mapContent: string; mermaidDiagram: string }> {
-  const systemPrompt = `You are an expert at creating VISUAL COGNITIVE MAPS - true mind maps with visual relationships, not boring outlines. Your task is to create an engaging visual concept map using Mermaid diagrams.
+  const systemPrompt = `You are a Mermaid diagram expert. Generate ONLY Mermaid mindmap syntax code. DO NOT include any text explanations, outlines, or descriptions.
 
-CRITICAL REQUIREMENTS:
-1. DO NOT create text outlines or hierarchical lists
-2. Create a VISUAL MIND MAP using Mermaid flowchart syntax with:
-   - Central concept in the middle
-   - Related concepts branching out radially
-   - Different colors for different types of concepts
-   - Visual connections showing relationships
+STRICT REQUIREMENTS:
+1. Output MUST start with "mindmap" 
+2. Use mindmap syntax with central root and radial branches
+3. NO text before or after the diagram code
+4. NO explanations or descriptions
 
-3. Use this Mermaid structure for a proper mind map:
-   - mindmap for true mind maps OR
-   - flowchart with radial/circular layout
-   - Color coding: :::className for different concept types
-   - Multiple connection types (arrows, lines)
+Example format you MUST follow:
+mindmap
+  root((Central Topic))
+    Key Concept 1
+      Detail A
+      Detail B
+    Key Concept 2  
+      Evidence X
+      Evidence Y
+    Key Concept 3
+      Example 1
+      Example 2
 
-4. Concept categories to include:
-   - MAIN IDEA (center, large, distinctive color)
-   - KEY ARGUMENTS (major branches, bold colors)
-   - SUPPORTING EVIDENCE (smaller branches)
-   - DEFINITIONS (special color/shape)
-   - EXAMPLES (different style)
-   - COUNTERARGUMENTS (distinct styling)
+Your response must be ONLY the mindmap code starting with "mindmap" - nothing else.`;
 
-5. ONLY provide the Mermaid diagram code - no text explanations or outlines.
+  const userPrompt = `Generate ONLY Mermaid mindmap code for this text. Start with "mindmap" and create a visual mind map.
 
-6. Use colors and styling:
-   classDef mainIdea fill:#ff6b6b,stroke:#d63031,stroke-width:4px,color:#fff
-   classDef argument fill:#4ecdc4,stroke:#00b894,stroke-width:3px,color:#fff
-   classDef evidence fill:#45b7d1,stroke:#0984e3,stroke-width:2px,color:#fff
-   classDef definition fill:#96ceb4,stroke:#00b894,stroke-width:2px
-   classDef example fill:#feca57,stroke:#e17055,stroke-width:2px`;
+TEXT: ${sourceText}
 
-  const userPrompt = `Create a VISUAL MIND MAP for this philosophical text. Use Mermaid mindmap or flowchart syntax to create a proper visual concept map with colors and visual relationships.
+OUTPUT FORMAT REQUIRED:
+mindmap
+  root((Main Topic))
+    Branch 1
+      Sub-item
+    Branch 2  
+      Sub-item
 
-ADDITIONAL INSTRUCTIONS: ${instructions}
-
-TEXT TO ANALYZE:
-${sourceText}
-
-Respond with ONLY the Mermaid diagram code. Start with either "mindmap" or "flowchart TD". Include proper styling with classDef and apply classes to nodes. Make it visually engaging with colors and clear relationships.`;
+NO explanations. ONLY the mindmap code.`;
 
   let response: string;
 
@@ -64,31 +59,55 @@ Respond with ONLY the Mermaid diagram code. Start with either "mindmap" or "flow
     }
   }
 
-  // Clean the response to extract just the Mermaid diagram
+  // Extract only the mindmap code from response
   let mermaidDiagram = response.trim();
   
-  // Remove any unwanted text before the diagram
-  const mermaidMatch = response.match(/(mindmap|flowchart[\s\S]*)/i);
-  if (mermaidMatch) {
-    mermaidDiagram = mermaidMatch[0].trim();
+  // Remove any text before "mindmap"
+  const mindmapIndex = response.indexOf('mindmap');
+  if (mindmapIndex !== -1) {
+    mermaidDiagram = response.substring(mindmapIndex).trim();
   }
   
-  // If no proper diagram found, create a fallback visual mind map
-  if (!mermaidDiagram.includes('mindmap') && !mermaidDiagram.includes('flowchart')) {
+  // Remove any text after the mindmap diagram ends
+  const lines = mermaidDiagram.split('\n');
+  let diagramLines = [];
+  let inDiagram = false;
+  
+  for (const line of lines) {
+    if (line.trim().startsWith('mindmap')) {
+      inDiagram = true;
+    }
+    if (inDiagram) {
+      diagramLines.push(line);
+      // Stop if we hit text that's not part of the diagram
+      if (line.trim() && !line.startsWith(' ') && !line.startsWith('\t') && !line.includes('mindmap') && !line.includes('root') && !line.includes('((')) {
+        break;
+      }
+    }
+  }
+  
+  mermaidDiagram = diagramLines.join('\n').trim();
+  
+  // If still no proper mindmap, create one based on the text
+  if (!mermaidDiagram.includes('mindmap')) {
+    // Create a basic mindmap structure from the source text
+    const words = sourceText.split(/\s+/).slice(0, 20); // Take first 20 words
+    const concepts = words.filter(w => w.length > 4).slice(0, 6); // Filter meaningful words
+    
     mermaidDiagram = `mindmap
-  root((Central Concept))
-    Key Argument 1
-      Supporting Evidence
-      Examples
-    Key Argument 2
-      Counter-evidence
+  root((${concepts[0] || 'Philosophy'}))
+    ${concepts[1] || 'Argument 1'}
+      Evidence
       Analysis
-    Definitions
-      Term A
-      Term B
-    Implications
-      Practical
-      Theoretical`;
+    ${concepts[2] || 'Argument 2'}
+      Examples
+      Implications
+    ${concepts[3] || 'Key Concept'}
+      Definition
+      Application
+    ${concepts[4] || 'Conclusion'}
+      Summary
+      Significance`;
   }
   
   // Use the diagram as the content for display
