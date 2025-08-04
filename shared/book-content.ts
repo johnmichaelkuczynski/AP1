@@ -9,7 +9,7 @@ export interface BookContent {
 }
 
 export const bookContent: BookContent = {
-  title: "What Are Propositions and What Is Truth?",
+  title: "Analytic Philosophy",
   author: "John-Michael Kuczynski",
   sections: [
     {

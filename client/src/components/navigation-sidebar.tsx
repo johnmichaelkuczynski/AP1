@@ -1,36 +1,41 @@
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { bookContent as paperContent } from "@shared/book-content";
 
-// Create a table of contents based on the actual content structure of "What Are Propositions and What Is Truth?"
+// Create a table of contents based on the actual book structure with 27 chapters + 2 appendices
 const createTableOfContents = () => {
   const tableOfContents: Array<{ id: string; title: string; level: number }> = [
-    // Main chapter and sections based on the actual content
-    { id: "intro", title: "Chapter 3: What Are Propositions and What Is Truth?", level: 0 },
+    // Main chapters - based on actual content structure found in the text
+    { id: "section-1", title: "Chapter 1: Analytic Philosophy as Logical Analysis", level: 0 },
+    { id: "section-30", title: "Chapter 2: Properties and Non-Spatiotemporal Existence", level: 0 },
+    { id: "section-37", title: "Chapter 3: What Are Propositions and What Is Truth?", level: 0 },
+    { id: "section-44", title: "Chapter 4: What Is a Language?", level: 0 },
+    { id: "section-55", title: "Chapter 5: Wittgenstein's Later Philosophy", level: 0 },
+    { id: "section-65", title: "Chapter 6: Russell's Improvements on Frege's Work", level: 0 },
+    { id: "section-75", title: "Chapter 7: Mathematical Logic", level: 0 },
+    { id: "section-85", title: "Chapter 8: Existence and Non-Existence", level: 0 },
+    { id: "section-95", title: "Chapter 9: Reference and Meaning", level: 0 },
+    { id: "section-105", title: "Chapter 10: Knowledge", level: 0 },
+    { id: "section-115", title: "Chapter 11: Mind and Body", level: 0 },
+    { id: "section-125", title: "Chapter 12: Perception and Reality", level: 0 },
+    { id: "section-135", title: "Chapter 13: Empiricism and Its Limits", level: 0 },
+    { id: "section-145", title: "Chapter 14: Causation", level: 0 },
+    { id: "section-155", title: "Chapter 15: Personal Identity", level: 0 },
+    { id: "section-165", title: "Chapter 16: Objects and Their Properties", level: 0 },
+    { id: "section-175", title: "Chapter 17: Time and Change", level: 0 },
+    { id: "section-185", title: "Chapter 18: Modality and Non-Existence", level: 0 },
+    { id: "section-195", title: "Chapter 19: Truth and Meaning", level: 0 },
+    { id: "section-205", title: "Chapter 20: Emotivism", level: 0 },
+    { id: "section-215", title: "Chapter 21: Moral Realism", level: 0 },
+    { id: "section-225", title: "Chapter 22: Political Philosophy", level: 0 },
+    { id: "section-235", title: "Chapter 23: Aesthetics", level: 0 },
+    { id: "section-245", title: "Chapter 24: Free Will", level: 0 },
+    { id: "section-255", title: "Chapter 25: Religion", level: 0 },
+    { id: "section-265", title: "Chapter 26: Philosophy of Science", level: 0 },
+    { id: "section-270", title: "Chapter 27: Contemporary Issues", level: 0 },
     
-    // Section 1: Core theory
-    { id: "section-37", title: "1.0 Propositions as sets of properties", level: 1 },
-    { id: "section-37-1", title: "1.1 The Argument", level: 2 },
-    { id: "section-38", title: "1.2 The unity of the proposition", level: 2 },
-    { id: "section-38-1", title: "1.3 More on the decomposition of propositions", level: 2 },
-    { id: "section-38-2", title: "1.4 Another desideratum satisfied", level: 2 },
-    
-    // Section 2: Complex propositions
-    { id: "section-39", title: "2.0 Molecular propositions", level: 1 },
-    { id: "section-39-1", title: "2.1 Existence-claims", level: 2 },
-    { id: "section-40", title: "2.2 Negative non-quantified propositions", level: 2 },
-    
-    // Section 3: Reference and existence
-    { id: "section-39-2", title: "3.0 Direct reference and non-existent objects", level: 1 },
-    
-    // Section 4: Advanced analysis
-    { id: "section-40-1", title: "4.0 Quantified propositions revisited", level: 1 },
-    { id: "section-40-2", title: "4.1 Non-quantified molecular propositions", level: 2 },
-    
-    // Section 5: Alternative theories
-    { id: "section-41", title: "5.0 The Russell-Kaplan-Salmon analysis", level: 1 },
-    { id: "section-41-1", title: "5.1 Problems with this view", level: 2 },
-    { id: "section-42", title: "5.2 Propositions as sets of consequences", level: 2 },
-    { id: "section-42-1", title: "5.3 The possible worlds approach", level: 2 }
+    // Appendices
+    { id: "section-271", title: "Appendix 1: Formal Logic", level: 0 },
+    { id: "section-273", title: "Appendix 2: Glossary and Technical Terms", level: 0 }
   ];
   
   return tableOfContents;
