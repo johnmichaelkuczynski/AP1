@@ -28,7 +28,7 @@ const createTableOfContents = () => {
     { id: "section-115", title: "Chapter 11: Cartesian Skepticism and the Birth of Epistemology", level: 1 },
     { id: "section-125", title: "Chapter 12: Skepticism and the Justification of Inductive Inference", level: 1 },
     { id: "section-135", title: "Chapter 13: Empiricism and Its Limits", level: 1 },
-    { id: "section-145", title: "Chapter 14: Causation", level: 1 },
+    { id: "section-145", title: "Chapter 14: Determinism, Randomness, and Unpredictability", level: 1 },
     { id: "section-155", title: "Chapter 15: Personal Identity", level: 1 },
     { id: "section-165", title: "Chapter 16: Objects and Their Properties", level: 1 },
     { id: "section-175", title: "Chapter 17: Time and Change", level: 1 },
