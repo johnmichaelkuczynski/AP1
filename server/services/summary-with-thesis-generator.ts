@@ -1,5 +1,5 @@
 import { generateAIResponse } from './ai-models.js';
-import type { AIModel } from '../../shared/schema.js';
+import type { AIModel } from '@shared/schema';
 
 export async function generateSummaryWithThesis(
   sourceText: string,
@@ -19,11 +19,11 @@ Summary (3–6 sentences)
 Selected passage:
 ${sourceText}`;
 
-  const response = await generateAIResponse(model, prompt);
+  const response = await generateAIResponse(model, prompt, true, [], sourceText);
 
   // Parse the response to extract thesis and summary
-  const thesisMatch = response.match(/(?:Thesis:?\s*)(.*?)(?=\n\s*Summary:|\n\n|$)/is);
-  const summaryMatch = response.match(/(?:Summary:?\s*)(.*?)$/is);
+  const thesisMatch = response.match(/(?:Thesis:?\s*)(.*?)(?=\n\s*Summary:|\n\n|$)/i);
+  const summaryMatch = response.match(/(?:Summary:?\s*)(.*?)$/i);
 
   const thesis = thesisMatch ? thesisMatch[1].trim() : "Thesis extraction failed";
   const summary = summaryMatch ? summaryMatch[1].trim() : "Summary extraction failed";

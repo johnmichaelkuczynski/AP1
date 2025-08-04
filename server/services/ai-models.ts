@@ -33,35 +33,29 @@ function getModelDisplayName(model: AIModel): string {
   return modelNames[model] || model;
 }
 
-function getPaperContext(): string {
-  const fullContent = getFullDocumentContent();
-  
+// Token-aware context management
+function getCompactContext(): string {
   return `You are an AI assistant for an academic learning platform focused on "What Are Propositions and What Is Truth?" by John-Michael Kuczynski.
 
 This document is a comprehensive philosophical analysis exploring fundamental questions about the nature of propositions and truth. The content covers:
 
 - The nature of propositions as sets of properties
-- Truth as instantiatedness of properties
+- Truth as instantiatedness of properties  
 - Decomposition of propositions into constituent properties
 - The unity of propositions and how they combine elements
 - Molecular propositions including existence-claims and negative propositions
 - Direct reference theory and the problem of non-existent objects
 - The relationship between properties, instantiation, and truth conditions
 
-CURRENT DOCUMENT CONTENT:
-${fullContent}
-
-You should help users understand:
-- What propositions are and how they relate to sets of properties
-- The nature of truth as instantiatedness
-- How propositions decompose into constituent elements
-- The philosophical problems of unity and synthesis in propositions
-- Direct reference theory and its implications
-- Molecular propositions and logical operators
-- The relationship between existence, properties, and truth
-- How this analysis solves traditional philosophical problems about propositions
-
 Answer questions about this philosophical analysis, provide clear explanations of the concepts about propositions and truth, and help users develop their understanding of these fundamental philosophical questions. Focus on conceptual clarity, logical reasoning, and the technical philosophical arguments presented in the text.`;
+}
+
+function getContextWithSelectedText(selectedText: string): string {
+  const baseContext = getCompactContext();
+  return `${baseContext}
+
+SELECTED TEXT CONTEXT:
+${selectedText.substring(0, 15000)}`; // Limit to ~15k chars to stay within token limits
 }
 
 // Helper function to clean markdown and improve formatting
@@ -292,8 +286,8 @@ Respond thoughtfully to continue our discussion about this passage on human free
   }
 }
 
-export async function generateAIResponse(model: AIModel, prompt: string, isInstruction: boolean = false, chatHistory: ChatMessage[] = []): Promise<string> {
-  const paperContext = getPaperContext();
+export async function generateAIResponse(model: AIModel, prompt: string, isInstruction: boolean = false, chatHistory: ChatMessage[] = [], selectedText?: string): Promise<string> {
+  const paperContext = selectedText ? getContextWithSelectedText(selectedText) : getCompactContext();
   
   // Build conversation context from history - keep it concise
   let conversationContext = "";
@@ -419,7 +413,7 @@ async function generatePerplexityResponse(prompt: string, systemPrompt: string):
 
 
 export async function generateQuiz(model: AIModel, sourceText: string, instructions: string, includeAnswerKey: boolean = false): Promise<{ testContent: string; answerKey?: string }> {
-  const paperContext = getPaperContext();
+  const paperContext = getContextWithSelectedText(sourceText);
   
   const systemPrompt = `${paperContext}
 
@@ -514,7 +508,7 @@ ${includeAnswerKey ? 'Please provide both the test questions AND a separate answ
 }
 
 export async function generateStudyGuide(model: AIModel, sourceText: string, instructions: string): Promise<{ guideContent: string }> {
-  const paperContext = getPaperContext();
+  const paperContext = getContextWithSelectedText(sourceText);
   
   const systemPrompt = `${paperContext}
 
@@ -590,7 +584,7 @@ Please provide a well-structured study guide that helps students understand and 
 }
 
 export async function generateStudentTest(model: AIModel, sourceText: string, instructions: string, questionTypes?: string[], questionCount?: number): Promise<{ testContent: string }> {
-  const paperContext = getPaperContext();
+  const paperContext = getContextWithSelectedText(sourceText);
   
   const systemPrompt = `${paperContext}
 

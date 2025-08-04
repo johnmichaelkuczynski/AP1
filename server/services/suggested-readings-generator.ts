@@ -44,7 +44,7 @@ EXAMPLE FORMAT:
 • "Title Two" by Author Name - Brief relevance explanation.`;
 
   try {
-    const response = await generateAIResponse(model, systemPrompt, userPrompt, false);
+    const response = await generateAIResponse(model, userPrompt, true, [], sourceText);
     
     return {
       readingsList: response

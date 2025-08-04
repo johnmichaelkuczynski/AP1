@@ -1,23 +1,4 @@
-// Import helper functions from ai-models.ts
-async function generateOpenAIResponse(prompt: string, systemPrompt: string): Promise<string> {
-  const { generateAIResponse } = await import("./ai-models.js");
-  return generateAIResponse("openai", prompt + "\n\n" + systemPrompt, true);
-}
-
-async function generateAnthropicResponse(prompt: string, systemPrompt: string): Promise<string> {
-  const { generateAIResponse } = await import("./ai-models.js");
-  return generateAIResponse("anthropic", prompt + "\n\n" + systemPrompt, true);
-}
-
-async function generateDeepSeekResponse(prompt: string, systemPrompt: string): Promise<string> {
-  const { generateAIResponse } = await import("./ai-models.js");
-  return generateAIResponse("deepseek", prompt + "\n\n" + systemPrompt, true);
-}
-
-async function generatePerplexityResponse(prompt: string, systemPrompt: string): Promise<string> {
-  const { generateAIResponse } = await import("./ai-models.js");
-  return generateAIResponse("perplexity", prompt + "\n\n" + systemPrompt, true);
-}
+import { generateAIResponse } from "./ai-models.js";
 import { AIModel } from "@shared/schema";
 
 export async function generateCognitiveMap(
@@ -72,29 +53,13 @@ Provide your response in the exact format specified: TEXT MAP first, then MERMAI
   let response: string;
 
   try {
-    switch (model) {
-      case "openai":
-        response = await generateOpenAIResponse(userPrompt, systemPrompt);
-        break;
-      case "anthropic":
-        response = await generateAnthropicResponse(userPrompt, systemPrompt);
-        break;
-      case "deepseek":
-        response = await generateDeepSeekResponse(userPrompt, systemPrompt);
-        break;
-      case "perplexity":
-        response = await generatePerplexityResponse(userPrompt, systemPrompt);
-        break;
-      default:
-        // Fallback to OpenAI
-        response = await generateOpenAIResponse(userPrompt, systemPrompt);
-        break;
-    }
+    // Use generateAIResponse with selected text context
+    response = await generateAIResponse(model, userPrompt, true, [], sourceText);
   } catch (error) {
     console.error(`Error with ${model} model:`, error);
     // Fallback to OpenAI if the selected model fails
     try {
-      response = await generateOpenAIResponse(userPrompt, systemPrompt);
+      response = await generateAIResponse("openai", userPrompt, true, [], sourceText);
     } catch (fallbackError) {
       console.error("Fallback to OpenAI also failed:", fallbackError);
       throw new Error("Failed to generate cognitive map with all available models");

@@ -1,5 +1,5 @@
 import { generateAIResponse } from './ai-models.js';
-import type { AIModel } from '../../shared/schema.js';
+import type { AIModel } from '@shared/schema';
 
 export async function generateThesisDeepDive(
   sourceText: string,
@@ -36,13 +36,13 @@ Cross-Comparison
 Selected passage:
 ${sourceText}`;
 
-  const response = await generateAIResponse(model, prompt);
+  const response = await generateAIResponse(model, prompt, true, [], sourceText);
 
   // Parse the response to extract each section
-  const extractedThesisMatch = response.match(/(?:Extracted Thesis:?\s*)(.*?)(?=\n\s*Original Wording:|\n\n)/is);
-  const originalWordingMatch = response.match(/(?:Original Wording:?\s*)(.*?)(?=\n\s*Modern Applications:|\n\n)/is);
-  const modernApplicationsMatch = response.match(/(?:Modern Applications:?\s*)(.*?)(?=\n\s*Cross-Comparison:|\n\n)/is);
-  const crossComparisonMatch = response.match(/(?:Cross-Comparison:?\s*)(.*?)$/is);
+  const extractedThesisMatch = response.match(/(?:Extracted Thesis:?\s*)(.*?)(?=\n\s*Original Wording:|\n\n)/i);
+  const originalWordingMatch = response.match(/(?:Original Wording:?\s*)(.*?)(?=\n\s*Modern Applications:|\n\n)/i);
+  const modernApplicationsMatch = response.match(/(?:Modern Applications:?\s*)(.*?)(?=\n\s*Cross-Comparison:|\n\n)/i);
+  const crossComparisonMatch = response.match(/(?:Cross-Comparison:?\s*)(.*?)$/i);
 
   const extractedThesis = extractedThesisMatch ? extractedThesisMatch[1].trim() : "Thesis extraction failed";
   const originalWording = originalWordingMatch ? originalWordingMatch[1].trim() : "Original wording extraction failed";

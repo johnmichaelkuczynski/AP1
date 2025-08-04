@@ -67,7 +67,7 @@ ${userPrompt}
 
 Generate a podcast script following the formatting rules above.`;
 
-    const script = await generateAIResponse(model, podcastPrompt, true, []);
+    const script = await generateAIResponse(model, podcastPrompt, true, [], selectedText);
     
     // If audio generation is requested, create TTS
     let audioUrl: string | undefined;
