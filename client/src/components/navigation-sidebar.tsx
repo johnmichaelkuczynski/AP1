@@ -41,10 +41,10 @@ const createTableOfContents = () => {
     { id: "section-215", title: "Chapter 21: Moral Conventionalism and Moral Nihilism", level: 1 },
     { id: "section-225", title: "Chapter 22: Self-Interest and Morality", level: 1 },
     { id: "section-235", title: "Chapter 23: Kant's Ethics", level: 1 },
-    { id: "section-245", title: "Chapter 24: Free Will", level: 1 },
+    { id: "section-245", title: "Chapter 24: Metaethics", level: 1 },
     { id: "section-255", title: "Chapter 25: Religion", level: 1 },
-    { id: "section-265", title: "Chapter 26: Philosophy of Science", level: 1 },
-    { id: "section-270", title: "Chapter 27: Contemporary Issues", level: 1 },
+    { id: "section-265", title: "Chapter 26: Existentialism", level: 1 },
+    { id: "section-270", title: "Chapter 27: Law and Morality", level: 1 },
     
     // Appendices
     { id: "section-271", title: "Appendix 1: Formal Logic", level: 0 },
