@@ -26,7 +26,7 @@ const createTableOfContents = () => {
     { id: "part-4", title: "PART 4: Knowledge and Reality", level: 0 },
     { id: "section-105", title: "Chapter 10: Knowledge", level: 1 },
     { id: "section-115", title: "Chapter 11: Cartesian Skepticism and the Birth of Epistemology", level: 1 },
-    { id: "section-125", title: "Chapter 12: Perception and Reality", level: 1 },
+    { id: "section-125", title: "Chapter 12: Skepticism and the Justification of Inductive Inference", level: 1 },
     { id: "section-135", title: "Chapter 13: Empiricism and Its Limits", level: 1 },
     { id: "section-145", title: "Chapter 14: Causation", level: 1 },
     { id: "section-155", title: "Chapter 15: Personal Identity", level: 1 },
