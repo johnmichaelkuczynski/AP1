@@ -40,7 +40,7 @@ const createTableOfContents = () => {
     { id: "section-205", title: "Chapter 20: Emotivism", level: 1 },
     { id: "section-215", title: "Chapter 21: Moral Conventionalism and Moral Nihilism", level: 1 },
     { id: "section-225", title: "Chapter 22: Self-Interest and Morality", level: 1 },
-    { id: "section-235", title: "Chapter 23: Aesthetics", level: 1 },
+    { id: "section-235", title: "Chapter 23: Kant's Ethics", level: 1 },
     { id: "section-245", title: "Chapter 24: Free Will", level: 1 },
     { id: "section-255", title: "Chapter 25: Religion", level: 1 },
     { id: "section-265", title: "Chapter 26: Philosophy of Science", level: 1 },
