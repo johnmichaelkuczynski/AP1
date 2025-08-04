@@ -15,7 +15,11 @@ export const bookContent: BookContent = {
     {
       id: "section-1",
       title: "Section 1",
-      content: `Chapter 1
+      content: `Part I
+
+The Analysis of Analysis
+
+Chapter 1
 
 Analytic Philosophy as Logical Analysis
 
