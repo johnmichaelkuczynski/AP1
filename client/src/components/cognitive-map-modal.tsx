@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { useMutation } from "@tanstack/react-query";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
@@ -6,10 +6,12 @@ import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Card } from "@/components/ui/card";
 import { ScrollArea } from "@/components/ui/scroll-area";
-import { Download, FileText, Loader2 } from "lucide-react";
+import { Download, FileText, Loader2, RefreshCw } from "lucide-react";
 import { apiRequest } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
 import { AIModel, CognitiveMap } from "@shared/schema";
+import { Network } from "vis-network";
+import { DataSet } from "vis-data";
 
 interface CognitiveMapModalProps {
   isOpen: boolean;
@@ -27,6 +29,8 @@ export default function CognitiveMapModal({
   selectedModel: defaultModel = "openai"
 }: CognitiveMapModalProps) {
   const [currentMap, setCurrentMap] = useState<CognitiveMap | null>(null);
+  const [networkInstance, setNetworkInstance] = useState<Network | null>(null);
+  const networkRef = useRef<HTMLDivElement>(null);
   const { toast } = useToast();
 
   // Auto-generate on open
@@ -108,22 +112,156 @@ export default function CognitiveMapModal({
     URL.revokeObjectURL(url);
   };
 
-  const renderMermaidDiagram = () => {
+  // Create interactive network visualization
+  useEffect(() => {
+    if (currentMap?.mermaidDiagram && networkRef.current && isOpen) {
+      try {
+        // Parse the JSON network data from mermaidDiagram
+        const networkData = JSON.parse(currentMap.mermaidDiagram);
+        
+        // Create vis-network datasets
+        const nodes = new DataSet(networkData.nodes.map((node: any) => ({
+          id: node.id,
+          label: node.label,
+          color: {
+            background: node.color,
+            border: node.color,
+            highlight: {
+              background: node.color,
+              border: '#000000'
+            }
+          },
+          font: {
+            color: '#ffffff',
+            size: 14,
+            face: 'Arial'
+          },
+          shape: 'circle',
+          size: node.type === 'main' ? 30 : 20,
+          borderWidth: 2
+        })));
+
+        const edges = new DataSet(networkData.edges.map((edge: any) => ({
+          from: edge.from,
+          to: edge.to,
+          label: edge.label,
+          font: { 
+            size: 12, 
+            color: '#666666',
+            strokeWidth: 0.5,
+            strokeColor: '#ffffff'
+          },
+          color: {
+            color: '#666666',
+            highlight: '#333333'
+          },
+          smooth: {
+            type: 'continuous',
+            roundness: 0.3
+          }
+        })));
+
+        // Network options
+        const options = {
+          physics: {
+            enabled: true,
+            stabilization: { iterations: 100 },
+            barnesHut: {
+              gravitationalConstant: -2000,
+              centralGravity: 0.1,
+              springLength: 100,
+              springConstant: 0.04,
+              damping: 0.09
+            }
+          },
+          layout: {
+            improvedLayout: true
+          },
+          interaction: {
+            dragNodes: true,
+            dragView: true,
+            zoomView: true,
+            hover: true
+          },
+          nodes: {
+            chosen: {
+              node: function(values: any, id: any, selected: any, hovering: any) {
+                values.size = values.size * 1.2;
+              }
+            }
+          },
+          edges: {
+            chosen: {
+              edge: function(values: any, id: any, selected: any, hovering: any) {
+                values.width = 3;
+              }
+            }
+          }
+        };
+
+        // Create network
+        if (networkInstance) {
+          networkInstance.destroy();
+        }
+        
+        const data = { nodes: nodes as any, edges: edges as any };
+        const network = new Network(networkRef.current, data, options);
+        setNetworkInstance(network);
+
+        // Add click event listener
+        network.on("click", function (params) {
+          if (params.nodes.length > 0) {
+            const nodeId = params.nodes[0];
+            const node = networkData.nodes.find((n: any) => n.id === nodeId);
+            if (node) {
+              toast({
+                title: node.label,
+                description: `Type: ${node.type}`,
+                duration: 2000
+              });
+            }
+          }
+        });
+
+      } catch (error) {
+        console.error("Failed to create network visualization:", error);
+      }
+    }
+
+    return () => {
+      if (networkInstance) {
+        networkInstance.destroy();
+      }
+    };
+  }, [currentMap, isOpen, networkInstance]);
+
+  const renderInteractiveNetwork = () => {
     if (!currentMap?.mermaidDiagram) return null;
     
     return (
       <div className="mt-6">
-        <h3 className="text-lg font-semibold mb-4">Visual Diagram</h3>
+        <div className="flex items-center justify-between mb-4">
+          <h3 className="text-lg font-semibold">Interactive Cognitive Map</h3>
+          <Button
+            variant="outline"
+            size="sm"
+            onClick={() => {
+              if (networkInstance) {
+                networkInstance.fit({ animation: true });
+              }
+            }}
+          >
+            <RefreshCw className="w-4 h-4 mr-2" />
+            Reset View
+          </Button>
+        </div>
         <div 
-          className="border rounded-lg p-4 bg-white dark:bg-slate-900 overflow-auto"
-          style={{ minHeight: "400px" }}
-        >
-          <pre className="text-sm font-mono whitespace-pre-wrap">
-            {currentMap.mermaidDiagram}
-          </pre>
-          <div className="mt-4 text-sm text-muted-foreground">
-            Note: This is the Mermaid.js diagram code. In a full implementation, this would render as an interactive visual diagram.
-          </div>
+          ref={networkRef}
+          className="border rounded-lg bg-white dark:bg-slate-900"
+          style={{ width: "100%", height: "500px" }}
+        />
+        <div className="mt-4 text-sm text-muted-foreground">
+          Click and drag nodes to explore relationships. Hover over nodes for details.
         </div>
       </div>
     );
@@ -169,7 +307,7 @@ export default function CognitiveMapModal({
                   </div>
                 </Card>
                 
-                {renderMermaidDiagram()}
+                {renderInteractiveNetwork()}
               </ScrollArea>
             </div>
           ) : (

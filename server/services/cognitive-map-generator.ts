@@ -6,42 +6,35 @@ export async function generateCognitiveMap(
   instructions: string,
   model: AIModel
 ): Promise<{ mapContent: string; mermaidDiagram: string }> {
-  const systemPrompt = `You are a Mermaid diagram expert. Generate ONLY Mermaid mindmap syntax code. DO NOT include any text explanations, outlines, or descriptions.
+  const systemPrompt = `You are a cognitive map expert. Generate a JSON structure for an interactive network visualization. 
 
-STRICT REQUIREMENTS:
-1. Output MUST start with "mindmap" 
-2. Use mindmap syntax with central root and radial branches
-3. NO text before or after the diagram code
-4. NO explanations or descriptions
+Create a cognitive map with:
+1. A central concept node
+2. 5-8 related concept nodes around it
+3. Meaningful relationships between concepts
+4. Different node types (main concept, arguments, evidence, definitions)
 
-Example format you MUST follow:
-mindmap
-  root((Central Topic))
-    Key Concept 1
-      Detail A
-      Detail B
-    Key Concept 2  
-      Evidence X
-      Evidence Y
-    Key Concept 3
-      Example 1
-      Example 2
+Output ONLY valid JSON in this exact format:
+{
+  "nodes": [
+    {"id": "main", "label": "Central Concept", "type": "main", "color": "#4285F4"},
+    {"id": "concept1", "label": "Key Concept", "type": "argument", "color": "#EA4335"},
+    {"id": "concept2", "label": "Supporting Idea", "type": "evidence", "color": "#34A853"}
+  ],
+  "edges": [
+    {"from": "main", "to": "concept1", "label": "supports"},
+    {"from": "main", "to": "concept2", "label": "relates to"}
+  ]
+}
 
-Your response must be ONLY the mindmap code starting with "mindmap" - nothing else.`;
+Use these colors: main=#4285F4, argument=#EA4335, evidence=#34A853, definition=#FBBC04
+NO explanations. ONLY JSON.`;
 
-  const userPrompt = `Generate ONLY Mermaid mindmap code for this text. Start with "mindmap" and create a visual mind map.
+  const userPrompt = `Generate a cognitive map JSON for this philosophical text. Extract the main concepts and their relationships.
 
 TEXT: ${sourceText}
 
-OUTPUT FORMAT REQUIRED:
-mindmap
-  root((Main Topic))
-    Branch 1
-      Sub-item
-    Branch 2  
-      Sub-item
-
-NO explanations. ONLY the mindmap code.`;
+Output ONLY the JSON structure with nodes and edges. No explanations.`;
 
   let response: string;
 
@@ -59,68 +52,73 @@ NO explanations. ONLY the mindmap code.`;
     }
   }
 
-  // Extract only the mindmap code from response
-  let mermaidDiagram = response.trim();
+  // Extract JSON from the AI response
+  let networkData;
+  let mermaidDiagram = "";
   
-  // Remove any text before "mindmap"
-  const mindmapIndex = response.indexOf('mindmap');
-  if (mindmapIndex !== -1) {
-    mermaidDiagram = response.substring(mindmapIndex).trim();
-  }
-  
-  // Remove any text after the mindmap diagram ends
-  const lines = mermaidDiagram.split('\n');
-  let diagramLines = [];
-  let inDiagram = false;
-  
-  for (const line of lines) {
-    if (line.trim().startsWith('mindmap')) {
-      inDiagram = true;
-    }
-    if (inDiagram) {
-      diagramLines.push(line);
-      // Stop if we hit text that's not part of the diagram
-      if (line.trim() && !line.startsWith(' ') && !line.startsWith('\t') && !line.includes('mindmap') && !line.includes('root') && !line.includes('((')) {
-        break;
-      }
-    }
-  }
-  
-  mermaidDiagram = diagramLines.join('\n').trim();
-  
-  // If still no proper mindmap, create one based on the text
-  if (!mermaidDiagram.includes('mindmap')) {
-    // Create a basic mindmap structure from the source text
-    const words = sourceText.split(/\s+/).slice(0, 20); // Take first 20 words
-    const concepts = words.filter(w => w.length > 4).slice(0, 6); // Filter meaningful words
+  try {
+    // Try to parse JSON directly
+    const cleanResponse = response.trim();
     
-    mermaidDiagram = `mindmap
-  root((${concepts[0] || 'Philosophy'}))
-    ${concepts[1] || 'Argument 1'}
-      Evidence
-      Analysis
-    ${concepts[2] || 'Argument 2'}
-      Examples
-      Implications
-    ${concepts[3] || 'Key Concept'}
-      Definition
-      Application
-    ${concepts[4] || 'Conclusion'}
-      Summary
-      Significance`;
+    // Look for JSON content
+    const jsonMatch = cleanResponse.match(/\{[\s\S]*\}/);
+    if (jsonMatch) {
+      networkData = JSON.parse(jsonMatch[0]);
+    } else {
+      throw new Error("No JSON found in response");
+    }
+    
+    // Validate the structure
+    if (!networkData.nodes || !networkData.edges) {
+      throw new Error("Invalid JSON structure");
+    }
+    
+    // Convert to mermaidDiagram for compatibility
+    mermaidDiagram = JSON.stringify(networkData, null, 2);
+    
+  } catch (error) {
+    console.error("Failed to parse AI response as JSON:", error);
+    
+    // Create fallback network data from source text
+    const words = sourceText.split(/\s+/).slice(0, 20);
+    const concepts = words.filter(w => w.length > 4).slice(0, 6);
+    
+    networkData = {
+      nodes: [
+        { id: "main", label: concepts[0] || "Central Concept", type: "main", color: "#4285F4" },
+        { id: "arg1", label: concepts[1] || "Key Argument", type: "argument", color: "#EA4335" },
+        { id: "arg2", label: concepts[2] || "Supporting Idea", type: "argument", color: "#EA4335" },
+        { id: "ev1", label: concepts[3] || "Evidence", type: "evidence", color: "#34A853" },
+        { id: "def1", label: concepts[4] || "Definition", type: "definition", color: "#FBBC04" },
+        { id: "con1", label: concepts[5] || "Conclusion", type: "argument", color: "#EA4335" }
+      ],
+      edges: [
+        { from: "main", to: "arg1", label: "supports" },
+        { from: "main", to: "arg2", label: "relates to" },
+        { from: "arg1", to: "ev1", label: "evidenced by" },
+        { from: "main", to: "def1", label: "defines" },
+        { from: "arg1", to: "con1", label: "leads to" }
+      ]
+    };
+    
+    mermaidDiagram = JSON.stringify(networkData, null, 2);
   }
   
-  // Use the diagram as the content for display
-  let mapContent = `Visual Cognitive Map Generated
+  // Use the network data as the content
+  let mapContent = `Interactive Cognitive Map
 
-This is an interactive visual mind map showing the conceptual relationships in the selected text. The diagram below displays:
+This cognitive map shows the conceptual relationships in your selected text as an interactive network:
 
-• Central concepts in the middle
-• Related ideas branching outward
-• Different colors for different types of concepts
-• Visual connections showing logical relationships
+${networkData.nodes.map((node: any) => `• ${node.label} (${node.type})`).join('\n')}
 
-The mind map provides a spatial representation of the philosophical arguments and their interconnections.`;
+Relationships:
+${networkData.edges.map((edge: any) => {
+  const fromNode = networkData.nodes.find((n: any) => n.id === edge.from);
+  const toNode = networkData.nodes.find((n: any) => n.id === edge.to);
+  return `• ${fromNode?.label || edge.from} ${edge.label} ${toNode?.label || edge.to}`;
+}).join('\n')}
+
+Click and drag nodes to explore the connections. Different colors represent different concept types.`;
 
   console.log("Generated cognitive map content:", response);
   console.log("Map content length:", response.length);
