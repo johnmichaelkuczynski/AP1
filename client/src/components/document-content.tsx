@@ -196,6 +196,43 @@ export default function DocumentContent({
         .map(paragraph => {
           if (!paragraph.trim()) return '';
           
+          // Check if this is a chapter heading (Chapter 1, Chapter 2, etc.)
+          const chapterMatch = paragraph.match(/^Chapter (\d+)$/);
+          if (chapterMatch) {
+            const chapterNum = parseInt(chapterMatch[1]);
+            let chapterId = '';
+            
+            // Map chapter numbers to navigation section IDs
+            const chapterIdMap: Record<number, string> = {
+              1: 'section-1', 2: 'section-30', 3: 'section-37', 4: 'section-44', 5: 'section-55',
+              6: 'section-65', 7: 'section-75', 8: 'section-85', 9: 'section-95', 10: 'section-105',
+              11: 'section-115', 12: 'section-125', 13: 'section-135', 14: 'section-145', 15: 'section-155',
+              16: 'section-165', 17: 'section-175', 18: 'section-185', 19: 'section-195', 20: 'section-205',
+              21: 'section-215', 22: 'section-225', 23: 'section-235', 24: 'section-245', 25: 'section-255',
+              26: 'section-265', 27: 'section-270'
+            };
+            
+            chapterId = chapterIdMap[chapterNum] || `section-${chapterNum}`;
+            
+            return `<h2 id="${chapterId}" class="text-3xl font-bold mb-6 mt-12 text-slate-900 dark:text-slate-100 border-b-2 border-slate-200 dark:border-slate-700 pb-3">${paragraph.trim()}</h2>`;
+          }
+          
+          // Check if this is a part heading (Part I, Part V, etc.)
+          const partMatch = paragraph.match(/^Part ([IVX]+)$/);
+          if (partMatch) {
+            const partNum = partMatch[1];
+            let partId = '';
+            
+            // Map part numbers to navigation IDs
+            const partIdMap: Record<string, string> = {
+              'I': 'part-1', 'II': 'part-2', 'III': 'part-3', 'IV': 'part-4', 'V': 'part-5'
+            };
+            
+            partId = partIdMap[partNum] || `part-${partNum.toLowerCase()}`;
+            
+            return `<h1 id="${partId}" class="text-4xl font-bold mb-8 mt-16 text-slate-900 dark:text-slate-100 text-center">${paragraph.trim()}</h1>`;
+          }
+          
           // Check if this is a numbered section heading
           if (paragraph.match(/^[1-7]\.[0-9]+ /)) {
             let headingId = '';
