@@ -250,7 +250,7 @@ export default function DocumentContent({
           
           // Check if this is a part subtitle (like "The Analysis of Analysis")
           if (paragraph.match(/^The [A-Z]/) || paragraph.match(/^Ethics and Religion$/) || paragraph.match(/^Language and Thought$/) || paragraph.match(/^Knowledge and/) || paragraph.match(/^The Analysis of Analysis$/)) {
-            return `<h2 class="text-4xl font-bold mb-8 mt-4 text-slate-700 dark:text-slate-300 text-center italic">${paragraph.trim()}</h2>`;
+            return `<h2 class="text-4xl font-bold mb-8 mt-4 text-slate-700 dark:text-slate-300 text-center">${paragraph.trim()}</h2>`;
           }
           
           // Check if this is a subheading (shorter titles)
