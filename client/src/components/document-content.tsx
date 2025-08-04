@@ -339,10 +339,10 @@ export default function DocumentContent({
           <article className="prose prose-xl max-w-none text-slate-900 dark:text-slate-100 w-full leading-relaxed select-text">
             {/* Document Title */}
             <header className="text-center mb-12">
-              <h1 className="text-2xl font-semibold text-slate-900 dark:text-slate-100 mb-2">
+              <h1 className="text-5xl font-black text-slate-900 dark:text-slate-100 mb-6 leading-tight">
                 {paperContent.title}
               </h1>
-              <p className="text-lg font-medium text-slate-700 dark:text-slate-300 text-center">
+              <p className="text-3xl font-bold text-slate-700 dark:text-slate-300 text-center">
                 by {paperContent.author}
               </p>
             </header>
